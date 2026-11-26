@@ -1,0 +1,23 @@
+=== app_windows_on.sh 2026-11-13T13:34:11 ===
+Using glasses: A06B4AEB6312423
+--- helper running? (a number = yes)
+14357
+14364
+--- does it hear a request? (expect "ping answered")
+--------- beginning of main
+11-13 13:34:14.856 I/GwHelper(14375): ping answered
+11-13 13:34:16.358 I/GwHelper(14388): am force-stop nextapp.fx -> 
+--- may the Glasses App keep windows open? (expect granted=true)
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+--- shell rights that matter
+      android.permission.INTERNAL_SYSTEM_WINDOW
+      android.permission.INJECT_EVENTS
+      android.permission.ACTIVITY_EMBEDDING
+      android.permission.ACTIVITY_EMBEDDING: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.ACTIVITY_EMBEDDING: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+
+=== done ===

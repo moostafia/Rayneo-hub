@@ -1,0 +1,5 @@
+=== app_windows_off.sh 2026-11-11T21:03:20 ===
+Using glasses: A06B4AEB6312423
+no helper was running
+
+=== done ===

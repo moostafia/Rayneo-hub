@@ -1,0 +1,16 @@
+=== mercury_paired.sh 2026-11-12T16:05:35 ===
+Using glasses: A06B4AEB6312423
+--- is a phone paired with the launcher? (an address = yes, empty = no)
+Result: Bundle[{mobileAddress=xx:xx:xx:xx:4F:EA, callResult=true}]
+--- what the system says is in front
+top_app = io.github.glassesapp
+top_app_leave = com.ffalconxr.mercury.launcher
+top_activity = io.github.glassesapp.LinkActivity
+--- the launcher, on closing apps (last lines)
+--- accounts on the glasses (matters for one fallback)
+  Accounts: 1
+    Account {name=865315521940101, type=com.rayneo.account}
+--- device owner
+no owners
+
+=== done ===

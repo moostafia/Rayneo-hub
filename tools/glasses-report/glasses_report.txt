@@ -1,0 +1,966 @@
+=== Glasses report 2026-11-10T13:08:50 ===
+--- adb devices
+List of devices attached
+A06B4AEB6312423        device product:RayNeoX3Pro model:ARGF20 device:MercuryLiteXR transport_id:235
+adb-R5CXC3KJ5DL-al3gyM._adb-tls-connect._tcp device product:pa3qcsx model:SM_S938W device:pa3q transport_id:215
+
+Using glasses: A06B4AEB6312423
+
+--- identity
+ro.product.model=ARGF20
+ro.product.manufacturer=RayNeo
+ro.build.version.release=12
+ro.build.version.sdk=32
+ro.build.type=user
+ro.build.fingerprint=RayNeo/RayNeoX3Pro/MercuryLiteXR:12/SKQ1.250204.001/3G2S:user/release-keys
+ro.debuggable=0
+ro.secure=1
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0
+ 13:08:52 up 2 days, 21:03,  0 users,  load average: 0.20, 0.22, 0.31
+
+--- memory overview
+MemTotal:        3865588 kB
+MemFree:          348564 kB
+MemAvailable:    2590316 kB
+Buffers:            6932 kB
+Cached:          2000236 kB
+SwapCached:         1792 kB
+Active:           616192 kB
+Inactive:        1637928 kB
+Active(anon):      84408 kB
+Inactive(anon):   263360 kB
+Active(file):     531784 kB
+Inactive(file):  1374568 kB
+Unevictable:       87272 kB
+Mlocked:           86088 kB
+SwapTotal:       2097148 kB
+SwapFree:        1646024 kB
+Dirty:                56 kB
+Writeback:             0 kB
+AnonPages:        332420 kB
+Mapped:           698424 kB
+
+--- current home
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.ffalconxr.mercury.launcher/.home.MainActivity
+
+--- all home apps
+2 activities found:
+  Activity #0:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.ffalconxr.mercury.launcher/.home.MainActivity
+  Activity #1:
+    priority=-1000 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.FallbackHome
+
+--- focused window
+  mCurrentFocus=Window{770ed90 u0 NotificationShade}
+  mFocusedApp=ActivityRecord{2f5f217 u0 io.github.glassesapp/.LinkActivity t488}
+
+--- PSS by process
+Total PSS by process:
+    214,772K: com.ffalconxr.mercury.launcher (pid 1876 / activities)
+    190,471K: system (pid 1291)
+     76,646K: android.process.media (pid 2506)
+     76,316K: com.android.systemui (pid 1757)
+     71,722K: io.github.glassesapp (pid 18057 / activities)
+     69,240K: com.rayneo.airuntime (pid 2601)
+     66,902K: vendor.qti.camera.provider@2.7-service_64 (pid 783)
+     46,544K: com.rayneo.media (pid 2534)
+     41,775K: com.iap.mobile.ar_pay (pid 2626)
+     31,590K: surfaceflinger (pid 827)
+     28,221K: com.android.bluetooth (pid 21019)
+     25,282K: zygote64 (pid 702)
+     24,605K: com.rayneo.phone (pid 2526)
+     21,508K: com.rayneo.record (pid 25592)
+     20,979K: media.hwcodec (pid 806)
+     20,148K: com.android.providers.media.module (pid 2454)
+     19,336K: com.leiniao.camera (pid 25445)
+     19,144K: com.rayneo.notes (pid 3958)
+     18,438K: com.rayneo.live.ai:interactor (pid 2457)
+     18,281K: audioserver (pid 822)
+     16,683K: android.hardware.audio.service_64 (pid 766)
+     16,031K: com.rayneo.live.ai (pid 5133)
+     15,893K: android.ext.services (pid 1898)
+     13,328K: vendor.qti.hardware.display.composer-service (pid 790)
+     12,700K: com.rayneo.xr.runtime (pid 2685)
+     12,593K: cameraserver (pid 886)
+     12,516K: com.android.permissioncontroller (pid 18024)
+     12,003K: com.android.inputmethod.latin (pid 2331)
+     11,771K: android.process.acore (pid 2524)
+     11,359K: webview_zygote (pid 1845)
+      9,621K: mediaserver (pid 944)
+      9,559K: media.codec (pid 951)
+      9,456K: media.swcodec (pid 973)
+      9,083K: com.android.keychain (pid 14138)
+      9,073K: com.rayneo.live.ai:rhotword:com.rayneo.live.ai.wakeup.RayNeoHotwordDetectionService:hotword_detector_2 (pid 22235)
+      8,781K: media.extractor (pid 941)
+      8,263K: media.metrics (pid 942)
+      7,126K: com.qualcomm.qtil.btdsda (pid 3593)
+      6,434K: init (pid 1)
+      6,095K: .pasr (pid 2479)
+      5,830K: com.qualcomm.timeservice (pid 24532)
+      5,813K: keystore2 (pid 612)
+      5,704K: vendor.qti.hardware.AGMIPC@1.0-service (pid 786)
+      5,224K: drmserver (pid 876)
+      4,943K: android.hardware.wifi@1.0-service (pid 776)
+      4,048K: netd (pid 701)
+      3,819K: iorapd (pid 878)
+      3,638K: android.hardware.sensors@2.1-service.multihal (pid 770)
+      3,609K: update_engine (pid 985)
+      3,496K: thermal-engine-v2 (pid 2344)
+      3,286K: ueventd (pid 204)
+      3,169K: vold (pid 560)
+      3,097K: init (pid 202)
+      3,077K: adbd (pid 1456)
+      2,944K: android.hardware.bluetooth@1.0-service-qti (pid 767)
+      2,919K: vendor.qti.hardware.perf-hal-service (pid 802)
+      2,741K: iorap.prefetcherd (pid 1684)
+      2,620K: android.hardware.security.keymint-service-qti (pid 557)
+      2,550K: traced_probes (pid 879)
+      2,364K: diag-router (pid 758)
+      2,297K: logd (pid 397)
+      2,291K: gpuservice (pid 825)
+      2,100K: qseecomd (pid 558)
+      2,095K: installd (pid 939)
+      2,084K: vendor.qti.hardware.display.allocator-service (pid 789)
+      1,961K: statsd (pid 700)
+      1,766K: sensors.qti (pid 841)
+      1,733K: wificond (pid 947)
+      1,587K: perfservice (pid 949)
+      1,576K: traced (pid 881)
+      1,561K: storaged (pid 945)
+      1,487K: android.hardware.gatekeeper@1.0-service-qti (pid 616)
+      1,484K: android.hardware.usb@1.2-service-qti (pid 774)
+      1,440K: bt_logger (pid 22315)
+      1,437K: cnss-daemon (pid 979)
+      1,424K: android.hardware.boot@1.2-service (pid 615)
+      1,405K: poweropt-service (pid 778)
+      1,393K: hwservicemanager (pid 427)
+      1,367K: android.hardware.thermal@2.0-service.qti-v2 (pid 1381)
+
+--- PSS by OOM
+Total PSS by OOM adjustment:
+    411,587K: Native
+         66,902K: vendor.qti.camera.provider@2.7-service_64 (pid 783)
+         31,590K: surfaceflinger (pid 827)
+         25,282K: zygote64 (pid 702)
+         20,979K: media.hwcodec (pid 806)
+         18,281K: audioserver (pid 822)
+         16,683K: android.hardware.audio.service_64 (pid 766)
+         13,328K: vendor.qti.hardware.display.composer-service (pid 790)
+         12,593K: cameraserver (pid 886)
+         11,359K: webview_zygote (pid 1845)
+          9,621K: mediaserver (pid 944)
+          9,559K: media.codec (pid 951)
+          9,456K: media.swcodec (pid 973)
+          8,781K: media.extractor (pid 941)
+          8,263K: media.metrics (pid 942)
+          6,434K: init (pid 1)
+          5,813K: keystore2 (pid 612)
+          5,704K: vendor.qti.hardware.AGMIPC@1.0-service (pid 786)
+          5,224K: drmserver (pid 876)
+          4,943K: android.hardware.wifi@1.0-service (pid 776)
+          4,048K: netd (pid 701)
+          3,819K: iorapd (pid 878)
+          3,638K: android.hardware.sensors@2.1-service.multihal (pid 770)
+          3,609K: update_engine (pid 985)
+          3,496K: thermal-engine-v2 (pid 2344)
+          3,286K: ueventd (pid 204)
+          3,169K: vold (pid 560)
+          3,097K: init (pid 202)
+          3,077K: adbd (pid 1456)
+          2,944K: android.hardware.bluetooth@1.0-service-qti (pid 767)
+          2,919K: vendor.qti.hardware.perf-hal-service (pid 802)
+          2,741K: iorap.prefetcherd (pid 1684)
+          2,620K: android.hardware.security.keymint-service-qti (pid 557)
+          2,550K: traced_probes (pid 879)
+          2,364K: diag-router (pid 758)
+          2,297K: logd (pid 397)
+          2,291K: gpuservice (pid 825)
+          2,100K: qseecomd (pid 558)
+          2,095K: installd (pid 939)
+          2,084K: vendor.qti.hardware.display.allocator-service (pid 789)
+          1,961K: statsd (pid 700)
+          1,766K: sensors.qti (pid 841)
+          1,733K: wificond (pid 947)
+          1,587K: perfservice (pid 949)
+          1,576K: traced (pid 881)
+          1,561K: storaged (pid 945)
+          1,487K: android.hardware.gatekeeper@1.0-service-qti (pid 616)
+          1,484K: android.hardware.usb@1.2-service-qti (pid 774)
+          1,440K: bt_logger (pid 22315)
+          1,437K: cnss-daemon (pid 979)
+          1,424K: android.hardware.boot@1.2-service (pid 615)
+          1,405K: poweropt-service (pid 778)
+          1,393K: hwservicemanager (pid 427)
+          1,367K: android.hardware.thermal@2.0-service.qti-v2 (pid 1381)
+          1,366K: vendor.qti.hardware.limits@1.1-service (pid 801)
+          1,356K: android.hardware.usb.gadget@1.2-service-qti (pid 1386)
+          1,304K: incidentd (pid 889)
+          1,272K: android.hardware.power-service (pid 769)
+          1,271K: servicemanager (pid 403)
+          1,270K: cdsprpcd (pid 962)
+          1,263K: gatekeeperd (pid 982)
+          1,247K: vendor.qti.memory.pasrmanager@1.0-service (pid 807)
+          1,201K: android.hardware.health@2.1-service (pid 768)
+          1,190K: vendor.qti.hardware.qseecom@1.0-service (pid 559)
+          1,177K: lmkd (pid 402)
+          1,153K: adsprpcd (pid 956)
+          1,150K: sscrpcd (pid 619)
+          1,136K: audioadsprpcd (pid 961)
+          1,119K: vendor.qti.hardware.power.powerstateservice@1.0-service (pid 618)
+
+--- RAM summary
+Total RAM: 3,865,588K (status normal)
+ Free RAM: 2,153,621K (   46,765K cached pss + 1,764,584K cached kernel +   342,272K free)
+DMA-BUF:    48,824K (    2,148K mapped +    46,676K unmapped)
+DMA-BUF Heaps:    48,824K
+DMA-BUF Heaps pool:   740,160K
+      GPU:    74,492K
+ Used RAM: 1,815,013K (1,423,977K used pss +   391,036K kernel)
+ Lost RAM:   190,990K
+     ZRAM:   151,372K physical used for   446,260K in swap (2,097,148K total swap)
+   Tuning: 192 (large 512), oom   322,560K, restore limit   107,520K (low-ram)
+
+--- top
+Tasks: 397 total,   1 running, 396 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3530952K used,   334636K free,     6932K buffers
+ Swap:  2097148K total,   446260K used,  1650888K free,  2000404K cached
+400%cpu   3%user   0%nice  16%sys 381%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+22664 shell        20   0 2.0G 4.7M 3.8M R 22.5   0.1   0:00.06 top -b -n 1 -m 30
+22629 root         20   0    0    0    0 I  3.2   0.0   0:00.19 [kworker/u8:4-memlat_wq]
+22612 root         20   0    0    0    0 I  3.2   0.0   0:01.77 [kworker/u8:0-memlat_wq]
+22285 shell        20   0 2.0G 3.4M 2.9M S  3.2   0.0   0:01.41 logcat -v long -v epoch
+ 1876 system       20   0 8.6G 279M 216M S  3.2   7.3  51:14.17 com.ffalconxr.mercury.launcher
+ 1456 shell        20   0 2.3G 7.0M 5.5M S  3.2   0.1  16:23.50 adbd --root_seclabel=u:r:su:s0
+22631 shell        20   0 2.0G 3.3M 2.7M S  0.0   0.0   0:00.05 sh /data/local/tmp/gr.sh
+22624 root         20   0    0    0    0 I  0.0   0.0   0:00.05 [kworker/3:0-events]
+22619 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:1]
+22618 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H]
+22617 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:2]
+22606 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:1-mm_percpu_wq]
+22599 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:1H]
+22596 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:2H]
+22593 root         20   0    0    0    0 I  0.0   0.0   0:00.63 [kworker/2:0-events]
+22592 root         20   0    0    0    0 I  0.0   0.0   0:02.96 [kworker/u8:3-memlat_wq]
+22586 root         20   0    0    0    0 I  0.0   0.0   0:00.01 [kworker/0:2-events]
+22580 root          0 -20    0    0    0 I  0.0   0.0   0:00.20 [kworker/3:0H-kblockd]
+22464 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/u9:2-hal_register_write_wq]
+22315 bluetooth    20   0 2.1G 3.9M 2.6M S  0.0   0.1   0:00.13 bt_logger
+22295 shell        20   0 2.0G 3.1M 2.6M S  0.0   0.0   0:06.59 process-tracker --interval 1000
+22281 shell        20   0 2.1G 3.5M 3.0M S  0.0   0.0   0:01.42 logcat -v long -v epoch
+22258 root          0 -20    0    0    0 S  0.0   0.0   0:01.97 [irq/391-dwc3]
+22255 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:2H]
+22254 root         20   0    0    0    0 I  0.0   0.0   0:00.76 [kworker/0:0-mm_percpu_wq]
+22252 system       30  10 2.0G 3.7M 3.0M S  0.0   0.0   0:01.66 logcat -b all -f /data/user_de/0/com.ffalconxr.mercury.launcher/files/logcat/865315521940101/logcat_163_2026_11_10_12_47_24-2026_11_10_13_47_24.log
+22250 root         20   0    0    0    0 I  0.0   0.0   0:01.00 [kworker/1:1-events]
+22235 u0_i9052     20   0 5.5G  85M  46M S  0.0   2.2   0:00.06 com.rayneo.live.ai:rhotword:com.rayneo.live.ai.wakeup.RayNeoHotwordDetectionS
+22234 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:2H]
+22233 root         20   0    0    0    0 I  0.0   0.0   0:00.03 [kworker/2:1-events]
+
+--- system packages
+package:com.ffalconxr.mercury.launcher.mini.test
+package:com.android.internal.display.cutout.emulation.corner
+package:com.android.internal.display.cutout.emulation.double
+package:com.android.providers.telephony
+package:com.android.dynsystem
+package:com.android.providers.media
+package:com.ffalconxr.mercury.launcher
+package:com.qti.service.colorservice
+package:com.android.internal.systemui.navbar.gestural_wide_back
+package:com.android.wallpapercropper
+package:com.tcl.android.networkstack.rro
+package:com.android.protips
+package:com.android.externalstorage
+package:com.android.htmlviewer
+package:com.android.companiondevicemanager
+package:com.android.providers.downloads
+package:com.android.networkstack.inprocess
+package:com.android.internal.systemui.onehanded.gestural
+package:com.sogou.inputmethod.iot
+package:android.qvaoverlay.common
+package:com.android.providers.downloads.ui
+package:com.android.pacprocessor
+package:android.overlay.common
+package:com.android.connectivity.resources
+package:com.android.internal.display.cutout.emulation.hole
+package:com.android.internal.display.cutout.emulation.tall
+package:com.android.modulemetadata
+package:com.android.certinstaller
+package:com.android.carrierconfig
+package:com.android.internal.systemui.navbar.threebutton
+package:android
+package:com.android.contacts
+package:com.android.egg
+package:com.android.mtp
+package:com.android.backupconfirm
+package:com.ffalcon.appcontainer
+package:com.rayneo.xr.runtime
+package:com.android.provision
+package:com.android.statementservice
+package:android.overlay.target
+package:com.ffalcon.calibration
+package:com.qti.pasrservice
+package:com.android.settings.intelligence
+package:com.android.internal.systemui.navbar.gestural_extra_wide_back
+package:com.android.providers.settings
+package:com.android.sharedstoragebackup
+package:com.android.wifi.resources.overlay.common
+package:com.android.mmitest
+package:com.android.webview
+package:com.android.inputdevices
+package:com.android.musicfx
+package:com.android.settings.overlay.common
+package:android.ext.shared
+package:com.rayneo.gallery
+package:com.android.onetimeinitializer
+package:com.android.server.telecom
+package:com.android.keychain
+package:com.qti.snapdragon.qdcm_ff
+package:com.android.wifi.resources.overlay.target
+package:android.ext.services
+package:com.android.wifi.resources
+package:com.android.phone.overlay.common
+package:com.android.carrierconfig.overlay.common
+package:com.android.systemui.overlay.common
+package:com.android.cameraextensions
+package:com.android.server.telecom.overlay.common
+package:com.android.localtransport
+package:com.android.packageinstaller
+package:com.android.theme.font.notoserifsource
+package:com.android.proxyhandler
+package:com.android.internal.display.cutout.emulation.waterfall
+package:com.android.inputmethod.latin
+package:com.rayneo.live.ai
+package:com.android.managedprovisioning
+package:com.rayneo.record
+package:com.android.soundpicker
+package:com.ffalcon.navigation
+package:com.android.wallpaper.livepicker
+package:com.ffalcon.translate
+package:com.android.storagemanager
+package:com.ffalcon.wordprompt
+package:com.android.settings
+package:com.android.networkstack.tethering.inprocess
+package:com.android.networkstack.permissionconfig
+package:android.overlay.oversea
+package:com.leiniao.camera
+package:com.rayneo.airuntime
+package:com.android.vpndialogs
+package:com.android.shell
+package:com.android.wallpaperbackup
+package:com.android.providers.blockednumber
+package:com.android.providers.userdictionary
+package:com.android.providers.media.module
+package:com.qualcomm.qti.seccamservice
+package:com.android.hotspot2.osulogin
+package:com.android.internal.systemui.navbar.gestural
+package:com.android.location.fused
+package:com.android.systemui
+package:com.android.bluetoothmidiservice
+package:com.qualcomm.qti.poweroffalarm
+package:com.android.hotwordenrollment.rayneo
+package:com.android.permissioncontroller
+package:com.android.traceur
+package:com.qualcomm.qti.qms.service.trustzoneaccess
+package:com.iap.mobile.ar_pay
+package:com.qualcomm.qti.server.wigig.tethering.rro
+package:com.qualcomm.qtil.btdsda
+package:com.android.bluetooth
+package:com.qualcomm.timeservice
+package:com.android.providers.contacts
+package:com.android.captiveportallogin
+package:com.android.internal.systemui.navbar.gestural_narrow_back
+package:com.android.cellbroadcastreceiver.overlay.common
+package:com.rayneo.media
+package:com.rayneo.notes
+package:com.rayneo.phone
+
+--- third-party packages
+package:com.ffalcon.mercury.android.sdk
+package:io.github.alexskuznetsov.xrspatial.sample
+package:com.sunfire.deviceinfo
+package:nextapp.fx
+package:com.TapLinkX3.app
+package:io.github.phoneapp
+package:com.RayneoGame.DragonMaster
+package:com.Ffalcon.BEATSPACE
+package:io.github.alexskuznetsov.xrspatial.samplepointer
+package:io.github.alexskuznetsov.xrspatial.samplebrowser
+package:io.github.glassesapp
+package:flar2.devcheck
+
+--- disabled packages
+
+--- accessibility
+null
+0
+
+--- input devices
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0018, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0019, vendor=0x0001, product=0x0001, version=0x0100
+      Identifier: bus=0x0018, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+      Identifier: bus=0x0000, vendor=0x0000, product=0x0000, version=0x0000
+    Sources: 0x00000101
+    Sources: 0x00000101
+    Sources: 0x00000101
+    Sources: 0x00005103
+    Sources: 0x00000101
+    Sources: 0x00005103
+    Sources: 0x00000101
+    Sources: 0x00000301
+
+--- settings system
+accelerometer_rotation=0
+alarm_alert=content://media/internal/audio/media/234?title=Cesium&canonical=1
+alarm_alert_set=1
+call_connected_tone_enabled=0
+cf611119a2491fb9519f0ba78b552850=fcfXhZziP5HqMwG0s/T3uFcr0vbiNhFlSz08MtqhVxc=
+com.rayneo.aispeech.audio.plan=true
+com.rayneo.aispeech.ttstimbre=girl
+dim_screen=1
+dtmf_tone=1
+dtmf_tone_type=0
+end_button_behavior=2
+haptic_feedback_enabled=1
+hearing_aid=0
+hide_rotation_lock_toggle_for_accessibility=0
+lockscreen_sounds_enabled=1
+mercury_fota_state=0
+mode_ringer_streams_affected=422
+mute_streams_affected=111
+notification_light_pulse=1
+notification_sound=content://media/internal/audio/media/15?title=On%20The%20Hunt&canonical=1
+notification_sound_set=1
+pointer_speed=0
+ringtone=content://media/internal/audio/media/166?title=Ring_Synth_04&canonical=1
+ringtone_set=1
+scale_for_gd=70.0
+scale_for_watch_x=15
+scale_for_watch_y=10
+screen_auto_brightness_adj=0.0
+screen_brightness=35
+screen_brightness_for_vr=86
+screen_brightness_mode=1
+screen_off_timeout=60000
+sound_effects_enabled=1
+time_12_24=24
+tty_mode=0
+user_rotation=0
+vibrate_when_ringing=0
+volume_alarm=6
+volume_bluetooth_sco=7
+volume_music=5
+volume_music_speaker=15
+volume_music_usb_headset=3
+volume_notification=12
+volume_ring=12
+volume_ring_speaker=6
+volume_system=12
+volume_voice=12
+volume_voice_earpiece=15
+volume_voice_speaker=11
+
+--- settings secure
+accessibility_button_mode=1
+accessibility_display_inversion_enabled=null
+accessibility_display_magnification_enabled=0
+accessibility_display_magnification_scale=2.0
+accessibility_enabled=0
+accessibility_magnification_capability=3
+adaptive_sleep=null
+android_id=da8117286507405d
+assistant=com.rayneo.live.ai/.wakeup.RayNeoVoiceInteractionService
+autofill_service=
+aware_enabled=0
+aware_lock_enabled=0
+backup_enabled=0
+backup_transport=com.android.localtransport/.LocalTransport
+bluetooth_address=A0:6B:4A:95:9A:1E
+bluetooth_name=RayNeo X3 Pro-2423
+charging_sounds_enabled=1
+charging_vibration_enabled=1
+clock_seconds=null
+default_input_method=com.android.inputmethod.latin/.LatinIME
+double_tap_to_wake=1
+doze_pulse_on_double_tap=null
+doze_tap_gesture=null
+enabled_input_methods=com.android.inputmethod.latin/.LatinIME
+high_priority=null
+hush_gesture_used=0
+icon_blacklist=null
+immersive_mode_confirmations=
+input_methods_subtype_history=com.android.inputmethod.latin/.LatinIME;-921088104
+install_non_market_apps=1
+keyguard_slice_uri=null
+location_mode=3
+lock_screen_allow_private_notifications=1
+lock_screen_owner_info_enabled=0
+lock_screen_show_notifications=1
+lockscreen.disabled=0
+lockscreen_show_controls=1
+lockscreen_show_wallet=1
+long_press_timeout=700
+manual_ringer_toggle_count=0
+media_button_receiver=
+mock_location=0
+mount_play_not_snd=1
+mount_ums_autostart=0
+mount_ums_notify_enabled=1
+mount_ums_prompt=1
+multi_press_timeout=300
+nas_settings_updated=1
+navigation_mode=0
+notification_badging=1
+notification_bubbles=1
+notification_history_enabled=null
+one_handed_mode_activated=0
+one_handed_mode_enabled=0
+power_menu_locked_show_content=1
+qs_show_brightness=null
+screensaver_activate_on_dock=1
+screensaver_activate_on_sleep=0
+screensaver_components=com.google.android.deskclock/com.android.deskclock.Screensaver
+screensaver_default_component=com.google.android.deskclock/com.android.deskclock.Screensaver
+screensaver_enabled=1
+selected_input_method_subtype=-1
+selected_spell_checker=com.android.inputmethod.latin/.spellcheck.AndroidSpellCheckerService
+selected_spell_checker_subtype=0
+show_ime_with_hard_keyboard=0
+show_media_when_bypassing=null
+show_zen_settings_suggestion=1
+silence_gesture=0
+skip_gesture=0
+sleep_timeout=-1
+snoozed_schedule_condition_provider=
+speak_password=1
+swipe_bottom_to_notification_enabled=0
+sync_parent_sounds=0
+sysui_do_not_disturb=null
+sysui_keyguard_left=null
+sysui_keyguard_right=null
+sysui_qs_fancy_anim=null
+sysui_qs_move_whole_rows=null
+sysui_qs_tiles=internet,bt,flashlight,dnd,alarm,airplane,controls,wallet,rotation,battery,cast,screenrecord,mictoggle,cameratoggle
+sysui_rounded_size=null
+sysui_tuner_version=4
+sysui_volume_down_silent=null
+sysui_volume_up_silent=null
+top_activity=io.github.glassesapp.LinkActivity
+top_activity_leave=com.ffalconxr.mercury.launcher.lockscreen.LockScreenActivity
+top_app=io.github.glassesapp
+top_app_leave=com.ffalconxr.mercury.launcher
+top_popup_create=type=1, title=com.ffalconxr.mercury.launcher/com.ffalconxr.mercury.launcher.lockscreen.LockScreenActivity, packageName=com.ffalconxr.mercury.launcher, flags=-2122251008
+top_popup_remove=type=1, title=com.ffalconxr.mercury.launcher/com.ffalconxr.mercury.launcher.lockscreen.LockScreenActivity, packageName=com.ffalconxr.mercury.launcher, flags=-2122251008
+touch_exploration_enabled=0
+trust_agents_initialized=1
+unknown_sources_default_reversed=1
+user_setup_complete=1
+voice_interaction_service=com.rayneo.live.ai/.wakeup.RayNeoVoiceInteractionService
+voice_recognition_service=com.rayneo.live.ai/.wakeup.RayNeoRecognitionService
+volume_hush_gesture=1
+wake_gesture_enabled=1
+zen_duration=0
+zen_settings_suggestion_viewed=0
+zen_settings_updated=1
+
+--- settings global
+VIDEO_RECORDING=0
+adb_enabled=1
+adb_wifi_enabled=0
+add_users_when_locked=0
+airplane_mode_on=0
+airplane_mode_radios=cell,bluetooth,wifi,nfc,wimax
+airplane_mode_toggleable_radios=bluetooth,wifi,nfc
+apply_ramping_ringer=0
+assisted_gps_enabled=1
+audio_safe_volume_state=3
+auto_time=1
+auto_time_zone=1
+average_time_to_discharge=-1
+battery_estimates_last_update_time=1794093040459
+ble_connect_state=0
+bluetooth_disabled_profiles=0
+bluetooth_on=1
+bluetooth_sanitized_exposure_notification_supported=1
+boot_count=8
+call_auto_retry=0
+captive_portal_mode=0
+car_dock_sound=/product/media/audio/ui/Dock.ogg
+car_undock_sound=/product/media/audio/ui/Undock.ogg
+cdma_cell_broadcast_sms=1
+charging_started_sound=/product/media/audio/ui/ChargingStarted.ogg
+com.rayneo.aispeech.tts_play=false
+data_roaming=1
+database_creation_buildid=SKQ1.250204.001
+deep_suspend_disabled_persist=0
+deep_suspend_disabled_tmporary=0
+deep_suspend_enabled=1
+deep_suspend_state=1
+default_install_location=0
+default_restrict_background_data=0
+desk_dock_sound=/product/media/audio/ui/Dock.ogg
+desk_undock_sound=/product/media/audio/ui/Undock.ogg
+device_name=ARGF20
+device_provisioned=1
+device_wearing=0
+device_wifi_dropping=1
+dock_audio_media_enabled=1
+dock_sounds_enabled=0
+dock_sounds_enabled_when_accessbility=0
+emergency_tone=0
+enable_non_resizable_multi_window=0
+force_resizable_activities=1
+geo_config={"area":"British Columbia","countryCode":"CAN","extra":"{\"city\":\"Parksville\",\"county\":\"Nanaimo\",\"district\":\"\",\"state\":\"British Columbia\"}","overseas":true,"updateTime":1793969003069,"ver":1}
+hdmi_control_auto_device_off_enabled=1
+heads_up_notifications_enabled=1
+is_playing_video=0
+last_running_time=0
+last_shutdown_temp=42.5
+last_shutdown_time=1794080200499
+lid_behavior=0
+lock_sound=/product/media/audio/ui/Lock.ogg
+low_battery_sound=/product/media/audio/ui/LowBattery.ogg
+low_battery_sound_timeout=0
+low_power=0
+max_sound_trigger_detection_service_ops_per_day=1000
+media_transmit_state=0
+mobile_data=1
+mobile_data_always_on=1
+mode_ringer=2
+netstats_enabled=1
+network_recommendations_enabled=0
+network_watchlist_last_report_time=1794294000000
+ntp_server_2=persist.vendor.ntp.svr_2
+power_sounds_enabled=1
+preferred_network_mode=33,33
+private_dns_mode=off
+psensor_rawdata_test_enabled=1
+set_install_location=0
+sound_trigger_detection_service_op_timeout=15000
+stay_on_while_plugged_in=0
+subscription_mode=0
+sysui_demo_allowed=0
+sysui_tuner_demo_on=0
+tethering_enable=1
+theater_mode_on=0
+time_remaining_estimate_based_on_usage=0
+time_remaining_estimate_millis=-1
+transition_animation_scale=1.0
+trusted_sound=/product/media/audio/ui/Trusted.ogg
+unlock_sound=/product/media/audio/ui/Unlock.ogg
+usb_mass_storage_enabled=1
+user_disabled_hdr_formats=
+wifi_display_on=0
+wifi_max_dhcp_retry_count=9
+wifi_migration_completed=1
+wifi_networks_available_notification_on=1
+wifi_on=0
+wifi_scan_always_enabled=1
+wifi_sleep_policy=2
+wifi_wakeup_enabled=1
+window_animation_scale=1.0
+wireless_charging_started_sound=/product/media/audio/ui/WirelessChargingStarted.ogg
+zen_duration=null
+zen_mode=0
+zen_mode_config_etag=1249128678
+zen_mode_ringer_level=2
+
+--- settings screens
+[SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.homepage.SettingsHomepageActivity
+[WIFI_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$WifiSettingsActivity
+[BLUETOOTH_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$ConnectedDeviceDashboardActivity
+[DISPLAY_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$DisplaySettingsActivity
+[SOUND_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$SoundSettingsActivity
+[DATE_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$DateTimeSettingsActivity
+[APPLICATION_DEVELOPMENT_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=-1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.development.DevelopmentSettingsDisabledActivity
+[ACCESSIBILITY_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$AccessibilitySettingsActivity
+[MANAGE_APPLICATIONS_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$ManageApplicationsActivity
+[INTERNAL_STORAGE_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$StorageDashboardActivity
+[BATTERY_SAVER_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$BatterySaverSettingsActivity
+[LOCALE_SETTINGS]
+1 activities found:
+  Activity #0:
+    priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings$LocalePickerActivity
+
+--- glasses app
+    versionName=0.1.0
+    lastUpdateTime=2026-11-09 21:58:31
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.CAMERA: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+--- battery
+Current Battery Service state:
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Max charging current: 2400000
+  Max charging voltage: 5000000
+  Charge counter: 0
+  status: 5
+  health: 2
+  present: true
+  level: 100
+  scale: 100
+  voltage: 4393
+  temperature: 210
+  technology: Li-ion
+
+--- bluetooth/wifi
+1
+0
+
+--- home app detail com.ffalconxr.mercury.launcher
+Activity Resolver Table:
+        8b48144 com.ffalconxr.mercury.launcher/.protocol.ProtocolActivity filter 2d5f22d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.userAgreement:
+        51fbfd6 com.ffalconxr.mercury.launcher/.wizard.WizardUserAgreementActivity filter 7c1257
+          Action: "android.intent.action.userAgreement"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        a48dd0a com.ffalconxr.mercury.launcher/.home.MainActivity filter 41b597b
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.MONKEY"
+          Category: "android.intent.category.DEFAULT"
+        4d3c8ac com.ffalconxr.mercury.launcher/.wizard.netconfig.NetConfigActivity filter 6590975
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.privacy:
+        50ac398 com.ffalconxr.mercury.launcher/.wizard.WizardPrivacyActivity filter cbdc7f1
+          Action: "android.intent.action.privacy"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.Enter1:
+        b00362 com.ffalconxr.mercury.launcher/.wizard.EnterActivity filter bc57cf3
+          Action: "android.intent.action.Enter1"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.BATTERY_OKAY:
+          Action: "android.intent.action.BATTERY_OKAY"
+          Action: "android.intent.action.BATTERY_LOW"
+      android.intent.action.ACTION_POWER_DISCONNECTED:
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.ACTION_POWER_DISCONNECTED"
+      android.intent.action.DEVICE_STORAGE_LOW:
+          Action: "android.intent.action.DEVICE_STORAGE_LOW"
+          Action: "android.intent.action.DEVICE_STORAGE_OK"
+      android.intent.action.DEVICE_STORAGE_OK:
+          Action: "android.intent.action.DEVICE_STORAGE_LOW"
+          Action: "android.intent.action.DEVICE_STORAGE_OK"
+      android.intent.action.BATTERY_LOW:
+          Action: "android.intent.action.BATTERY_OKAY"
+          Action: "android.intent.action.BATTERY_LOW"
+      android.intent.action.TIMEZONE_CHANGED:
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+      android.intent.action.TIME_SET:
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+      android.intent.action.BOOT_COMPLETED:
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Category: "android.intent.category.LAUNCHER"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+      android.intent.action.ACTION_POWER_CONNECTED:
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.ACTION_POWER_DISCONNECTED"
+Service Resolver Table:
+        1790d0c com.ffalconxr.mercury.launcher/com.android.camera.quickshot.QuickShotService filter 5cc6655
+      android.net.VpnService:
+        e9be136 com.ffalconxr.mercury.launcher/com.rayneo.rayneovpn.vpn.GnirehtetService filter cc18837 permission android.permission.BIND_VPN_SERVICE
+          Action: "android.net.VpnService"
+        32fedf8 com.ffalconxr.mercury.launcher/com.rayneo.watch.WatchImuService filter bba12d1
+        771f1a4 com.ffalconxr.mercury.launcher/com.ffalconxr.mercury.device.service.XRDeviceManagerService filter bfc0b0d
+        ebcdac2 com.ffalconxr.mercury.launcher/com.blankj.utilcode.util.MessengerUtils$ServerService filter 51c70d3
+        9f3a86a com.ffalconxr.mercury.launcher/com.rayneo.account.AuthenticationService filter 60b315b
+      android.intent.action.MAIN:
+        edbe42d com.ffalconxr.mercury.launcher/.home.MainActivity
+            com.ffalconxr.mercury.launcher/.home.MainActivity
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.DEFAULT"
+  Permission [com.launcher.audio.mode.permission] (94ec5c4):
+    perm=PermissionInfo{641cad com.launcher.audio.mode.permission}
+    codePath=/system_ext/priv-app/RayNeoLauncher
+    versionName=2026.10.24.09
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    declared permissions:
+      com.launcher.audio.mode.permission: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.DISABLE_KEYGUARD
+      android.permission.BLUETOOTH_ADVERTISE
+      android.permission.BLUETOOTH_SCAN
+      android.permission.FOREGROUND_SERVICE
+      android.permission.CAMERA
+      android.permission.LOCAL_MAC_ADDRESS
+      android.permission.MEDIA_CONTENT_CONTROL
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.REBOOT
+      android.permission.SET_TIME
+      android.permission.SET_TIME_ZONE
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.CHANGE_CONFIGURATION
+      android.permission.WRITE_SETTINGS
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.READ_PHONE_STATE
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.ANSWER_PHONE_CALLS
+      android.permission.BLUETOOTH_PRIVILEGED
+      android.permission.MANAGE_OWN_CALLS
+      android.permission.READ_CALL_LOG
+      android.permission.READ_CONTACTS
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.CHANGE_WIFI_MULTICAST_STATE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.TYPE_APPLICATION_OVERLAY
+      android.permission.MONITOR_INPUT
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.INJECT_EVENTS
+      android.permission.SHUTDOWN
+      android.permission.INTERNET
+      android.permission.RECOVERY
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+      android.permission.DELETE_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.INSTALL_PACKAGES
+      android.permission.WAKE_LOCK
+      android.permission.DEVICE_POWER
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.CAPTURE_AUDIO_OUTPUT
+      android.permission.RECORD_AUDIO
+      android.permission.ACCOUNT_MANAGER
+      android.permission.GET_ACCOUNTS
+      android.permission.BACKGROUND_EXECUTION_SERVICE
+      android.permission.GET_RUNNING_APPS
+      android.permission.MANAGE_WIFI_COUNTRY_CODE
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.CLEAR_APP_USER_DATA
+      android.permission.ACCESS_INSTANT_APPS
+      android.permission.MANAGE_DEBUGGING
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+    install permissions:
+      android.permission.BIND_INCALL_SERVICE: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.CONFIGURE_DISPLAY_COLOR_MODE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS: granted=true
+      android.permission.BIND_ATTENTION_SERVICE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=true
+
+--- rayneo/tcl services running
+  * ServiceRecord{8777284 u0 com.ffalconxr.mercury.launcher/com.rayneo.log.LogService}
+  * ServiceRecord{dacb326 u0 com.rayneo.media/.MediaCoreService}
+  * ServiceRecord{c2e7b u0 com.ffalconxr.mercury.launcher/com.amap.api.location.APSService}
+  * ServiceRecord{fc924d7 u0 com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+  * ServiceRecord{cf9a2e7 u0 com.rayneo.xr.runtime/com.rayneo.xr.server.service.MonitorService}
+  * ServiceRecord{135b706 u0 android.ext.services/.notification.Assistant}
+  * ServiceRecord{dbaf5bc u0 com.ffalconxr.mercury.launcher/.MercuryService}
+  * ServiceRecord{2ee07 u0 com.android.systemui/.keyguard.KeyguardService}
+  * ServiceRecord{94bdef3 u0 com.android.bluetooth/.btservice.AdapterService}
+  * ServiceRecord{45c7347 u0 com.android.systemui/.ImageWallpaper}
+  * ServiceRecord{963c7d1 u0 com.ffalconxr.mercury.launcher/com.rayneo.fota.UpdateService}
+  * ServiceRecord{81e31d6 u0 com.rayneo.airuntime/.AiService}
+  * ServiceRecord{a8df94 u0 com.ffalconxr.mercury.launcher/com.rayneo.platform.input.InputMonitorService}
+  * ServiceRecord{c8a6a14 u0 com.android.inputmethod.latin/.LatinIME}
+  * ServiceRecord{2e4a3de u0 com.android.bluetooth/.gatt.GattService}
+  * ServiceRecord{a097b03 u0 com.ffalconxr.mercury.launcher/.ipc.RemoteMultiService}
+  * ServiceRecord{2066467 u0 com.android.networkstack.inprocess/com.android.server.NetworkStackService}
+  * ServiceRecord{76735d0 u0 com.android.mtp/.MtpService}
+  * ServiceRecord{486aafa u0 com.android.bluetooth/.avrcpcontroller.AvrcpControllerService}
+  * ServiceRecord{f369925 u0 com.android.bluetooth/.hfpclient.HeadsetClientService}
+  * ServiceRecord{fce6443 u0 com.android.systemui/.doze.DozeService}
+  * ServiceRecord{ea8fcf1 u0 com.android.bluetooth/.avrcpcontroller.BluetoothMediaBrowserService}
+  * ServiceRecord{2e01020 u0 com.rayneo.live.ai/.wakeup.RayNeoHotwordDetectionService:hotword_detector_2}
+  * ServiceRecord{d17a122 u0 com.android.systemui/.SystemUIService}
+  * ServiceRecord{8135564 u0 com.ffalconxr.mercury.launcher/com.ffalconxr.mercury.device.service.XRDeviceManagerService}
+  * ServiceRecord{ccb28ab u0 com.android.bluetooth/.pbapclient.PbapClientService}
+  * ServiceRecord{8f49677 u0 com.rayneo.phone/com.ffalconxr.mercury.launcher.telephone.service.PhoneCoreService}
+  * ServiceRecord{2c44ff5 u0 com.rayneo.live.ai/.wakeup.RayNeoVoiceInteractionService}
+  * ServiceRecord{7eb4bf3 u0 com.android.systemui/.dump.SystemUIAuxiliaryDumpService}
+  * ServiceRecord{d41333a u0 com.android.server.telecom/.components.TelecomService}
+  * ServiceRecord{8b025df u0 com.qti.pasrservice/.PASRService}
+  * ServiceRecord{683a33e u0 com.android.location.fused/.FusedLocationService}
+  * ServiceRecord{7347b80 u0 com.android.networkstack.tethering.inprocess/com.android.networkstack.tethering.TetheringService}
+  * ServiceRecord{68fd33c u0 com.iap.mobile.ar_pay/com.iap.android.ar.aidl.Glass2PayService}
+  * ServiceRecord{f0442fb u0 com.ffalconxr.mercury.launcher/com.rayneo.rayneovpn.vpn.GnirehtetService}
+  * ServiceRecord{c88df55 u0 com.qualcomm.qtil.btdsda/.BtDsDaService}
+  * ServiceRecord{37f28f u0 com.android.bluetooth/.hid.HidHostService}
+  * ServiceRecord{8269b08 u0 com.android.bluetooth/.opp.BluetoothOppService}
+  * ServiceRecord{d54091c u0 com.android.bluetooth/.pan.PanService}
+  * ServiceRecord{2fb2633 u0 com.android.bluetooth/.a2dpsink.A2dpSinkService}
+  * ServiceRecord{ac763db u0 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl}
+
+=== done ===

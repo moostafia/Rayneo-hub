@@ -1,0 +1,162 @@
+=== owner_check.sh 2026-11-10T14:41:06 ===
+Using glasses: A06B4AEB6312423
+
+--- device admin feature
+feature:android.software.device_admin
+
+--- users
+Users:
+	UserInfo{0:Owner:c13} running
+
+--- accounts
+User UserInfo{0:Owner:c13}:
+  Accounts: 1
+    Account {name=865315521940101, type=com.rayneo.account}
+  
+  AccountId, Action_Type, timestamp, UID, TableName, Key
+  Accounts History
+  -1,action_called_account_remove,2026-11-09 21:34:42,1002,accounts,63
+  -1,action_called_account_remove,2026-11-09 21:34:44,1002,accounts,0
+  -1,action_called_account_remove,2026-11-09 21:34:50,1002,accounts,1
+  -1,action_called_account_remove,2026-11-09 21:35:06,1002,accounts,2
+  -1,action_called_account_remove,2026-11-09 21:35:38,1002,accounts,3
+  -1,action_called_account_remove,2026-11-09 21:36:25,1002,accounts,4
+  -1,action_called_account_remove,2026-11-09 21:36:27,1002,accounts,5
+  -1,action_called_account_remove,2026-11-09 21:36:32,1002,accounts,6
+  -1,action_called_account_remove,2026-11-09 21:36:49,1002,accounts,7
+  -1,action_called_account_remove,2026-11-09 21:37:21,1002,accounts,8
+  -1,action_called_account_remove,2026-11-09 21:38:08,1002,accounts,9
+  -1,action_called_account_remove,2026-11-09 21:39:10,1002,accounts,10
+  -1,action_called_account_remove,2026-11-09 21:40:28,1002,accounts,11
+  -1,action_called_account_remove,2026-11-09 21:41:13,1002,accounts,12
+  -1,action_called_account_remove,2026-11-09 21:41:16,1002,accounts,13
+  -1,action_called_account_remove,2026-11-09 21:41:34,1002,accounts,14
+  -1,action_called_account_remove,2026-11-09 21:42:06,1002,accounts,15
+  -1,action_called_account_remove,2026-11-09 21:42:53,1002,accounts,16
+  -1,action_called_account_remove,2026-11-09 21:42:56,1002,accounts,17
+  -1,action_called_account_remove,2026-11-09 21:43:00,1002,accounts,18
+  -1,action_called_account_remove,2026-11-09 21:43:17,1002,accounts,19
+  -1,action_called_account_remove,2026-11-09 21:43:49,1002,accounts,20
+  -1,action_called_account_remove,2026-11-09 21:44:36,1002,accounts,21
+  -1,action_called_account_remove,2026-11-09 21:45:38,1002,accounts,22
+  -1,action_called_account_remove,2026-11-09 21:46:55,1002,accounts,23
+  -1,action_called_account_remove,2026-11-09 21:48:27,1002,accounts,24
+  -1,action_called_account_remove,2026-11-09 21:50:15,1002,accounts,25
+  -1,action_called_account_remove,2026-11-09 21:52:16,1002,accounts,26
+  -1,action_called_account_remove,2026-11-09 21:54:34,1002,accounts,27
+  -1,action_called_account_remove,2026-11-09 21:57:06,1002,accounts,28
+  -1,action_called_account_remove,2026-11-09 21:59:53,1002,accounts,29
+  -1,action_called_account_remove,2026-11-09 22:02:55,1002,accounts,30
+  -1,action_called_account_remove,2026-11-09 22:08:28,1002,accounts,31
+  -1,action_called_account_remove,2026-11-09 22:08:32,1002,accounts,32
+
+--- current owners
+no owners
+
+--- device policy
+Current Device Policy Manager state:
+  Immutable state:
+    mHasFeature=true
+    mIsWatch=false
+    mIsAutomotive=false
+    mHasTelephonyFeature=false
+    mSafetyChecker=null
+  
+  
+  
+  Enabled Device Admins (User 0, provisioningState: 0):
+  
+    mPasswordOwner=-1
+    mUserControlDisabledPackages=[]
+    mAppsSuspended=false
+    mUserSetupComplete=true
+    mAffiliationIds={}
+    mNewUserDisclaimer=null
+  
+    PersonalAppsSuspensionHelper
+      critical packages: empty
+      launcher packages: 2 apps
+        0: com.ffalconxr.mercury.launcher
+        1: com.android.settings
+      accessibility services: empty
+      input method packages: 1 app
+        0: com.android.inputmethod.latin
+      SMS package: null
+      Settings package: com.android.settings
+      Packages subject to suspension: 26 apps
+        0: com.ffalcon.mercury.android.sdk
+        1: io.github.alexskuznetsov.xrspatial.sample
+        2: com.sunfire.deviceinfo
+        3: nextapp.fx
+        4: com.android.contacts
+        5: com.TapLinkX3.app
+        6: com.rayneo.xr.runtime
+        7: com.ffalcon.calibration
+        8: io.github.phoneapp
+        9: com.rayneo.gallery
+
+--- provisioning
+1
+1
+
+--- usage (last 7 days)
+      package=com.ffalconxr.mercury.launcher totalTimeUsed="04:35" lastTimeUsed="2026-11-10 12:50:18" totalTimeVisible="05:23" lastTimeVisible="2026-11-10 12:50:18" lastTimeComponentUsed="2026-11-10 12:50:17" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=28 
+      package=com.android.networkstack.inprocess totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=android totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.rayneo.xr.runtime totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.qti.pasrservice totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.providers.settings totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.server.telecom totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.keychain totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="2026-11-09 21:58:33" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=android.ext.services totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.rayneo.live.ai totalTimeUsed="00:15" lastTimeUsed="2026-11-09 09:56:45" totalTimeVisible="00:16" lastTimeVisible="2026-11-09 09:56:46" lastTimeComponentUsed="2026-11-10 13:46:21" totalTimeFS="00:14" lastTimeFS="2026-11-09 09:56:44" appLaunchCount=1 
+      package=com.rayneo.record totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.ffalcon.navigation totalTimeUsed="15:36" lastTimeUsed="2026-11-09 09:57:14" totalTimeVisible="15:39" lastTimeVisible="2026-11-09 09:57:16" lastTimeComponentUsed="2026-11-09 09:56:52" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=4 
+      package=com.android.settings totalTimeUsed="01:44" lastTimeUsed="2026-11-09 21:42:54" totalTimeVisible="01:46" lastTimeVisible="2026-11-09 21:42:55" lastTimeComponentUsed="2026-11-09 21:42:33" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=2 
+      package=com.android.networkstack.tethering.inprocess totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.leiniao.camera totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.rayneo.airuntime totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.providers.blockednumber totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.providers.userdictionary totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.providers.media.module totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.location.fused totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.systemui totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="2026-11-10 12:51:22" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=io.github.glassesapp totalTimeUsed="3:49:48" lastTimeUsed="2026-11-10 12:51:22" totalTimeVisible="3:50:15" lastTimeVisible="2026-11-10 12:51:22" lastTimeComponentUsed="2026-11-10 12:50:25" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=28 
+      package=com.android.permissioncontroller totalTimeUsed="01:11" lastTimeUsed="2026-11-09 21:43:54" totalTimeVisible="01:12" lastTimeVisible="2026-11-09 21:43:55" lastTimeComponentUsed="2026-11-10 13:11:18" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=2 
+      package=com.iap.mobile.ar_pay totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.bluetooth totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="2026-11-10 13:11:23" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.android.providers.contacts totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.rayneo.media totalTimeUsed="00:02" lastTimeUsed="2026-11-09 09:34:47" totalTimeVisible="00:03" lastTimeVisible="2026-11-09 09:34:48" lastTimeComponentUsed="2026-11-09 09:34:45" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=1 
+      package=com.rayneo.notes totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.rayneo.phone totalTimeUsed="00:00" lastTimeUsed="1969-12-31 17:00:00" totalTimeVisible="00:00" lastTimeVisible="1969-12-31 17:00:00" lastTimeComponentUsed="1969-12-31 17:00:00" totalTimeFS="00:00" lastTimeFS="1969-12-31 17:00:00" appLaunchCount=0 
+      package=com.ffalconxr.mercury.launcher 
+      package=com.android.networkstack.inprocess 
+      package=android 
+      package=com.rayneo.xr.runtime 
+      package=com.qti.pasrservice 
+      package=com.android.providers.settings 
+      package=com.android.server.telecom 
+      package=com.android.keychain 
+      package=android.ext.services 
+      package=com.rayneo.live.ai 
+      package=com.rayneo.record 
+      package=com.ffalcon.navigation 
+      package=com.android.settings 
+      package=com.android.networkstack.tethering.inprocess 
+      package=com.leiniao.camera 
+      package=com.rayneo.airuntime 
+      package=com.android.providers.blockednumber 
+      package=com.android.providers.userdictionary 
+      package=com.android.providers.media.module 
+      package=com.android.location.fused 
+      package=com.android.systemui 
+      package=io.github.glassesapp 
+      package=com.android.permissioncontroller 
+      package=com.iap.mobile.ar_pay 
+      package=com.android.bluetooth 
+      package=com.android.providers.contacts 
+      package=com.rayneo.media 
+      package=com.rayneo.notes 
+      package=com.rayneo.phone 
+
+=== done ===

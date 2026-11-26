@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- The Performance Explorer's Boost: asks Android to drop other apps' idle background processes (only ones
+         Android itself counts as safe to drop), which needs to see which apps are installed. -->
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:ignore="QueryAllPackagesPermission" />
+    <!-- Optional, for Boost to switch the system's window animations off: only works after a one-time grant over adb
+         (adb shell pm grant io.github.glassesapp android.permission.WRITE_SECURE_SETTINGS). -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:ignore="ProtectedPermissions" />
+    <!-- The Menu's Glasses page: the display's brightness and the screen timeout (allowed once over adb, or in Android's settings). -->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" tools:ignore="ProtectedPermissions" />
+    <!-- The Wi-Fi low-latency lock, used while streaming, needs this (without it the lock throws at start-up). -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Finding the phone on its hotspot / the local network. -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- Voice tapping: the microphone streams to the phone, which listens for "tap" and numbers. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Pinch to tap: the camera watches your hand (frames stay on the glasses). -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <!-- The Performance Explorer's file browser: the glasses' pictures, videos, downloads (Android 12 and below, then the media permissions). -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+    <application android:label="Glasses App" android:allowBackup="false"
+                 android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <activity android:name=".LinkActivity" android:exported="true"
+                  android:screenOrientation="landscape"
+                  android:windowSoftInputMode="stateAlwaysHidden|adjustNothing"
+                  android:configChanges="orientation|screenSize|keyboardHidden|keyboard|navigation">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- The app as the glasses' home screen. Off until the Menu's "Home screen" switch turns it on, so
+             installing the app changes nothing about Home. RayNeo's launcher stays installed and running. -->
+        <activity-alias android:name=".Home" android:targetActivity=".LinkActivity" android:exported="true"
+                        android:enabled="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+    </application>
+</manifest>

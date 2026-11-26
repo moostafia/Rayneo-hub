@@ -1,0 +1,42 @@
+=== widget_check.sh 2026-11-10T19:49:18 ===
+Using glasses: A06B4AEB6312423
+pid=26457
+
+--- widget + crash lines
+11-10 19:46:40.263 26457 26457 I XrPhone : cpu widgets on
+
+--- app log tail
+--------- beginning of main
+11-10 19:46:36.337 26457 26457 I thub.glassesap: Late-enabling -Xcheck:jni
+11-10 19:46:36.498 26457 26457 W re-initialized>: type=1400 audit(0.0:24913): avc: granted { execute } for path="/data/data/io.github.glassesapp/code_cache/startup_agents/d77b4fbe-agent.so" dev="dm-15" ino=10944 scontext=u:r:untrusted_app:s0:c93,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c93,c256,c512,c768 tclass=file app=io.github.glassesapp
+11-10 19:46:36.508 26457 26457 V studio.deploy: Startup agent attached to VM
+11-10 19:46:36.509 26457 26457 V studio.deploy: No existing instrumentation found. Loading instrumentation from instruments-c3716e42.jar
+11-10 19:46:36.529 26457 26457 W thub.glassesap: DexFile /data/data/io.github.glassesapp/code_cache/.studio/instruments-c3716e42.jar is in boot class path but is not in a known location
+11-10 19:46:37.462 26457 26457 V studio.deploy: ModifyParameterTransform failed: Landroid/app/ApplicationLoaders;
+11-10 19:46:37.896 26457 26457 W thub.glassesap: Redefining intrinsic method java.lang.Thread java.lang.Thread.currentThread(). This may cause the unexpected use of the original definition of java.lang.Thread java.lang.Thread.currentThread()in methods that have already been compiled.
+11-10 19:46:37.896 26457 26457 W thub.glassesap: Redefining intrinsic method boolean java.lang.Thread.interrupted(). This may cause the unexpected use of the original definition of boolean java.lang.Thread.interrupted()in methods that have already been compiled.
+11-10 19:46:38.923 26457 26457 I studio.deploy: Registering DispatchJNI
+11-10 19:46:38.923 26457 26457 I studio.deploy: Found com/android/tools/deploy/interpreter/JNI
+11-10 19:46:38.930 26457 26457 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10093; state: ENABLED
+11-10 19:46:39.243 26457 26457 I Perf    : Connecting to perf service.
+11-10 19:46:39.257 26457 26457 V GraphicsEnvironment: ANGLE Developer option for 'io.github.glassesapp' set to: 'default'
+11-10 19:46:39.258 26457 26457 V GraphicsEnvironment: ANGLE GameManagerService for io.github.glassesapp: false
+11-10 19:46:39.259 26457 26457 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-10 19:46:39.272 26457 26457 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-10 19:46:39.275 26457 26457 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-10 19:46:39.520 26457 26457 I XrPhone : world lock: FOLLOW
+11-10 19:46:39.599 26457 26457 I XrPhone : degrees of freedom: 6
+11-10 19:46:40.224 26457 26457 I XrPhone : phone screen 720x1560 shown 0.51 x 1.10 m
+11-10 19:46:40.244 26457 26457 I XrPhone : performance explorer app on (icon in the row)
+11-10 19:46:40.263 26457 26457 I XrPhone : cpu widgets on
+11-10 19:46:40.328 26457 26457 W XrPhone : wifi lock: java.lang.SecurityException: Neither user 10093 nor current process has android.permission.WAKE_LOCK.
+11-10 19:46:40.348 26457 26484 D CompatibilityChangeReporter: Compat change id reported: 191844585; UID 10093; state: ENABLED
+11-10 19:46:40.412 26457 26484 I XrPhone : phone not found (glasses at [])
+11-10 19:46:40.421 26457 26457 I XrPhone : status: Looking for your phone on the Wi-FiΓÇª
+11-10 19:46:41.550 26457 26468 W System  : A resource failed to call close. 
+11-10 19:46:44.409 26457 26457 I thub.glassesap: Explicit concurrent copying GC freed 831(54KB) AllocSpace objects, 0(0B) LOS objects, 24% free, 3508KB/4678KB, paused 107us,41us total 41.228ms
+11-10 19:46:44.411 26457 26457 I XrPhone : performance explorer: Boost on: 0 B freed, 0 other apps' idle processes dropped, drawing first
+
+--- cpu-meter thread
+
+=== done ===

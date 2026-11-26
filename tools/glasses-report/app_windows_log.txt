@@ -1,0 +1,69 @@
+=== app_windows_log.sh 2026-11-13T13:39:17 ===
+Using glasses: A06B4AEB6312423
+--- helper running? (a number = yes)
+14357
+14364
+--- what the Glasses App asked for, and what the helper did
+--- what Android did with those apps
+11-13 13:35:44.273 I/ActivityTaskManager( 1291): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=xzr.perfmon/io.github.glassesapp.LinkActivity (has extras)} from uid 1000
+11-13 13:35:58.666 I/LogicalDisplayMapper( 1291): Adding new display: 53: DisplayInfo{"Glasses App window", displayId 53", displayGroupId -1, FLAG_PRIVATE, real 720 x 1280, largest app 720 x 1280, smallest app 720 x 1280, appVsyncOff 0, presDeadline 16666666, mode 53, defaultMode 53, modes [{id=53, width=720, height=1280, fps=60.0, alternativeRefreshRates=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, type VIRTUAL, uniqueId "virtual:xzr.perfmon,10084,Glasses App window,0", app 720 x 1280, density 240 (240.0 x 240.0) dpi, layerStack 53, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner xzr.perfmon (uid 10084), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0}
+11-13 13:35:58.866 I/WindowManager( 1291): Override config changes=20005df8 {0.0 ?mcc?mnc ?localeList ?layoutDir sw480dp w480dp h853dp 240dpi lrg long port ?uimode ?night -touch -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 720, 1280) mAppBounds=Rect(0, 0 - 720, 1280) mMaxBounds=Rect(0, 0 - 720, 1280) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment} for displayId=53
+11-13 13:35:58.930 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 14805
+11-13 13:35:59.190 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=nextapp.fx/.ui.ExplorerActivity} from uid 2000
+11-13 13:36:44.284 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=com.ffalconxr.mercury.launcher/.home.LauncherHomeActivity (has extras)} from uid 1000
+11-13 13:36:45.032 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=com.ffalconxr.mercury.launcher/.home.LauncherHomeActivity (has extras)} from uid 1000
+11-13 13:36:46.354 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 1876
+11-13 13:36:54.258 I/ActivityTaskManager( 1291): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=xzr.perfmon/io.github.glassesapp.LinkActivity (has extras)} from uid 1000
+11-13 13:36:55.482 I/msm_vidc(15132): err : e9c18fc0:  avcD_143: msm_vidc_allow_s_fmt: type 9 not allowed in state START
+11-13 13:37:13.098 E/AppOps  ( 1291): java.lang.SecurityException: Specified package  under uid 1000 but it is not
+11-13 13:37:44.678 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=com.ffalconxr.mercury.launcher/.home.LauncherHomeActivity (has extras)} from uid 1000
+11-13 13:37:46.723 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 1876
+11-13 13:38:23.644 E/AppOps  ( 1291): java.lang.SecurityException: Specified package  under uid 1000 but it is not
+11-13 13:38:45.421 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=com.ffalconxr.mercury.launcher/.lockscreen.LockScreenActivity (has extras)} from uid 1000
+11-13 13:38:48.107 E/AppOps  ( 1291): java.lang.SecurityException: Specified package  under uid 1000 but it is not
+--- crashes
+--- screens Android has right now
+  DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4630946395081169537", 1280 x 480, modeId 1, defaultModeId 1, supportedModes [{id=1, width=1280, height=480, fps=60.000004, alternativeRefreshRates=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 160, 318.745 x 320.842 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=129, model=0x40446d35e4b05a}, deviceProductInfo DeviceProductInfo{name=, manufacturerPnpId=QCM, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state OFF, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.7992126, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+  DisplayDeviceInfo{"Glasses App window": uniqueId="virtual:xzr.perfmon,10084,Glasses App window,0", 720 x 1280, modeId 53, defaultModeId 53, supportedModes [{id=53, width=720, height=1280, fps=60.0, alternativeRefreshRates=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 240, 240.0 x 240.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, owner xzr.perfmon (uid 10084), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+    mDisplayId=0
+    mDisplayId=53
+  mDisplayId=0
+  mDisplayId=53
+--- which app is on which screen
+Display #0 (activities from top to bottom):
+  * Task{98c0ad4 #610 type=standard A=1000:com.ffalconxr.mercury.launcher U=0 visible=true visibleRequested=false mode=fullscreen translucent=false sz=1}
+  * Task{7c3d678 #1 type=home ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    * Task{7bd83b0 #2 type=home A=1000:com.ffalconxr.mercury.launcher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+  * Task{9f3984b #608 type=standard A=10084:xzr.perfmon U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+  * Task{f377896 #3 type=undefined ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=0}
+Display #53 (activities from top to bottom):
+  ResumedActivity: ActivityRecord{9dc8827 u0 com.ffalconxr.mercury.launcher/.lockscreen.LockScreenActivity t610}
+      * Task{98c0ad4 #610 type=standard A=1000:com.ffalconxr.mercury.launcher U=0 visible=true visibleRequested=false mode=fullscreen translucent=false sz=1}
+      * Task{7c3d678 #1 type=home ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        * Task{7bd83b0 #2 type=home A=1000:com.ffalconxr.mercury.launcher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      * Task{9f3984b #608 type=standard A=10084:xzr.perfmon U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      * Task{f377896 #3 type=undefined ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=0}
+--- what is using the processor (top 15)
+400%cpu  10%user   0%nice  19%sys 368%idle   0%iow   3%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+15250 shell        20   0 2.0G 4.6M 3.8M R 22.5   0.1   0:00.06 top -b -n 1 -m 15 -d 1
+13794 root         20   0    0    0    0 I  3.2   0.0   0:04.40 [kworker/u8:5-bwmon_wq]
+18900 shell        20   0 2.0G 2.9M 2.6M S  3.2   0.0   6:47.25 process-tracker --interval 1000
+15251 shell        20   0 2.0G 4.2M 3.6M S  0.0   0.1   0:00.01 tail -n 17
+15227 shell        20   0 2.0G 3.1M 2.5M S  0.0   0.0   0:00.04 sh /data/local/tmp/gr.sh
+15098 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/2:0H-kblockd]
+15077 root         20   0    0    0    0 I  0.0   0.0   0:00.12 [kworker/3:2-events]
+15005 root         20   0    0    0    0 I  0.0   0.0   0:00.12 [kworker/0:0-events]
+15003 root         20   0    0    0    0 I  0.0   0.0   0:01.33 [kworker/u8:7-memlat_wq]
+14701 u0_a84       20   0 6.1G 155M 117M S  0.0   4.1   1:09.92 xzr.perfmon
+14685 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:1H]
+14684 root         20   0    0    0    0 I  0.0   0.0   0:01.03 [kworker/u8:2-events_unbound]
+14522 root         20   0    0    0    0 I  0.0   0.0   0:00.05 [kworker/1:1-events]
+14364 shell        20   0 2.0G 1.6M 1.0M S  0.0   0.0   0:00.07 sh /data/local/tmp/gw_helper.sh
+14363 shell        20   0 2.0G 3.4M 2.8M S  0.0   0.0   0:01.14 logcat -v raw -s GwCmd:I -T 1
+--- helper pieces still running
+14357     1 sh /data/local/tmp/gw_helper.sh
+14363 14357 logcat -v raw -s GwCmd:I -T 1
+14364 14357 sh /data/local/tmp/gw_helper.sh
+
+=== done ===

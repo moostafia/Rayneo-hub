@@ -1,0 +1,68 @@
+=== cpuidle_check.sh 2026-11-10T19:40:00 ===
+Using glasses: A06B4AEB6312423
+
+--- cores
+0-3
+0-3
+
+--- cpu0
+online=1 gov=walt
+cat: /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: Permission denied
+cur=1996800 min=691200 smax= hwmax=1996800
+u:object_r:sysfs_devices_system_cpu:s0 driver
+u:object_r:sysfs_devices_system_cpu:s0 state0
+u:object_r:sysfs_devices_system_cpu:s0 state1
+state0 WFI time=42123668332 disable=0
+state1 silver-c3 time=842622878 disable=0
+state2 silver-c4 time=138587739433 disable=0
+
+--- cpu1
+online=1 gov=walt
+cat: /sys/devices/system/cpu/cpu1/cpufreq/scaling_max_freq: Permission denied
+cur=1804800 min=691200 smax= hwmax=1996800
+u:object_r:sysfs_devices_system_cpu:s0 driver
+u:object_r:sysfs_devices_system_cpu:s0 state0
+u:object_r:sysfs_devices_system_cpu:s0 state1
+state0 WFI time=41110622981 disable=0
+state1 silver-c3 time=782966682 disable=0
+state2 silver-c4 time=138941236805 disable=0
+
+--- cpu2
+online=1 gov=walt
+cat: /sys/devices/system/cpu/cpu2/cpufreq/scaling_max_freq: Permission denied
+cur=1804800 min=691200 smax= hwmax=1996800
+u:object_r:sysfs_devices_system_cpu:s0 driver
+u:object_r:sysfs_devices_system_cpu:s0 state0
+u:object_r:sysfs_devices_system_cpu:s0 state1
+state0 WFI time=41838911310 disable=0
+state1 silver-c3 time=838647871 disable=0
+state2 silver-c4 time=139133189684 disable=0
+
+--- cpu3
+online=1 gov=walt
+cat: /sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq: Permission denied
+cur=1996800 min=691200 smax= hwmax=1996800
+u:object_r:sysfs_devices_system_cpu:s0 driver
+u:object_r:sysfs_devices_system_cpu:s0 state0
+u:object_r:sysfs_devices_system_cpu:s0 state1
+state0 WFI time=41369760270 disable=0
+state1 silver-c3 time=775836363 disable=0
+state2 silver-c4 time=139125311661 disable=0
+
+--- idle time over 2s (us), per core
+before: 1166262251 446908926 1422640972 882497496
+after:  1168117161 448404451 1424513406 884364082
+
+--- labels
+u:object_r:proc_stat:s0                /proc/stat
+u:object_r:sysfs:s0                    /sys/devices/system/cpu/cpu0/cpufreq
+u:object_r:sysfs_devices_system_cpu:s0 /sys/devices/system/cpu/cpu0/cpuidle
+u:object_r:sysfs_devices_system_cpu:s0 /sys/devices/system/cpu/cpu0/cpuidle/state0
+
+--- power
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  level: 100
+
+=== done ===

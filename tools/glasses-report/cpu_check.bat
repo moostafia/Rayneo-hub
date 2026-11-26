@@ -1,0 +1,3 @@
+@echo off
+echo Measuring glasses CPU (read only)...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0glasses_report.ps1" cpu_check.sh cpu_check.txt

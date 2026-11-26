@@ -1,0 +1,50 @@
+=== window_watch.sh 2026-11-13T13:35:42 ===
+Using glasses: A06B4AEB6312423
+--- helper running? (a number = yes)
+14357
+14364
+--- free memory right now
+MemTotal:        3865588 kB
+MemAvailable:    2492792 kB
+SwapFree:        1685996 kB
+WATCHING for ~110 s. On the glasses: open Apps, tap FX, go into folders, tap things, press Back, until it misbehaves.
+--- did the Glasses App or the window app stop? (deaths, kills, force-stops)
+11-13 13:35:58.930 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 14805
+11-13 13:36:46.354 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 1876
+11-13 13:36:46.356 I/ActivityManager( 1291): Killing 14820:nextapp.fx/u0a88 (adj 700): stop nextapp.fx due to from pid 1876
+--- native crash / fatal signal (the cause, if it was a native crash)
+11-13 13:36:46.436 W/ActivityManager( 1291): setHasOverlayUi called on unknown pid: 14820
+--- Kotlin crash (if it was a Java exception)
+--- the Glasses App around the end
+11-13 13:37:15.403 I/XrPhone (14701): tracking (3 s): position tracked, head 0.03 m from the start (farthest 0.04), still jitter 0.323 deg (smoothed), level on 2.0 deg
+11-13 13:37:15.404 I/XrPhone (14701): video (3 s): in 90, shown 90, catch-ups 0, waiting 0
+11-13 13:37:18.166 I/XrPhone (14701): tap on something else: ignored, 9% across, 71% down
+11-13 13:37:18.171 I/XrPhone (14701): app windows: > input -d 53 keyevent 4
+11-13 13:37:18.445 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:18.445 I/XrPhone (14701): video (3 s): in 89, shown 88, catch-ups 0, waiting 0
+11-13 13:37:20.839 I/XrPhone (14701): tap: the cursor is on nothing
+11-13 13:37:21.448 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:21.448 I/XrPhone (14701): video (3 s): in 0, shown 0, catch-ups 0, waiting 0
+11-13 13:37:22.668 I/XrPhone (14701): tap: the cursor is on nothing
+11-13 13:37:24.450 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:24.450 I/XrPhone (14701): video (3 s): in 0, shown 0, catch-ups 0, waiting 0
+11-13 13:37:24.451 W/XrPhone (14701): No picture: the glasses' display isn't ready yet (got 2666 frames). Close Glasses App and open it again.
+11-13 13:37:27.467 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:27.468 I/XrPhone (14701): video (3 s): in 0, shown 0, catch-ups 0, waiting 0
+11-13 13:37:27.468 W/XrPhone (14701): No picture: the glasses' display isn't ready yet (got 2757 frames). Close Glasses App and open it again.
+11-13 13:37:29.115 I/XrPhone (14701): tap: the cursor is on nothing
+11-13 13:37:29.305 I/XrPhone (14701): tap: the cursor is on nothing
+11-13 13:37:30.476 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:30.477 I/XrPhone (14701): video (3 s): in 0, shown 0, catch-ups 0, waiting 0
+11-13 13:37:30.477 W/XrPhone (14701): No picture: the glasses' display isn't ready yet (got 2844 frames). Close Glasses App and open it again.
+11-13 13:37:31.525 I/XrPhone (14701): tap: the cursor is on nothing
+11-13 13:37:33.487 I/XrPhone (14701): tracking (3 s): position tracked, head 0.05 m from the start (farthest 0.05), still jitter 0.351 deg (smoothed), level on 1.6 deg
+11-13 13:37:33.488 I/XrPhone (14701): video (3 s): in 0, shown 0, catch-ups 0, waiting 0
+11-13 13:37:33.489 W/XrPhone (14701): No picture: the glasses' display isn't ready yet (got 2935 frames). Close Glasses App and open it again.
+--- tombstones (may say permission denied; that is fine)
+ls: /data/tombstones/: Permission denied
+--- memory after
+MemAvailable:    2554508 kB
+--- lines heard: 669
+
+=== done ===

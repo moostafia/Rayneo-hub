@@ -1,0 +1,353 @@
+=== cpu_check.sh 2026-11-10T15:03:01 ===
+Using glasses: A06B4AEB6312423
+
+--- focus
+  mCurrentFocus=Window{770ed90 u0 NotificationShade}
+  mFocusedApp=ActivityRecord{95bba16 u0 io.github.glassesapp/.LinkActivity t491}
+
+--- whole device (3 samples, 2s apart)
+Tasks: 407 total,   1 running, 406 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3472896K used,   392692K free,     6948K buffers
+ Swap:  2097148K total,   479268K used,  1617880K free,  1983716K cached
+400%cpu   6%user   0%nice  23%sys 368%idle   0%iow   3%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+23767 shell        20   0 2.1G 4.7M 3.9M R 25.8   0.1   0:00.07 top -b -n 3 -d 2 -m 20
+22992 root         20   0    0    0    0 I  3.2   0.0   0:17.01 [kworker/u8:4-bwmon_wq]
+ 1876 system       20   0 8.6G 271M 217M S  3.2   7.1  53:04.11 com.ffalconxr.mercury.launcher
+23762 shell        20   0 2.0G 3.2M 2.6M S  0.0   0.0   0:00.02 sh /data/local/tmp/gr.sh
+23758 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0]
+23756 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:0H]
+23730 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:3-rcu_gp]
+23719 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:1]
+23714 root          0 -20    0    0    0 I  0.0   0.0   0:02.47 [kworker/u9:3-hal_register_write_wq]
+23662 root          0 -20    0    0    0 I  0.0   0.0   0:01.52 [kworker/u9:2-hal_register_write_wq]
+23604 root          0 -20    0    0    0 I  0.0   0.0   0:00.04 [kworker/3:2H-kblockd]
+23595 root          0 -20    0    0    0 I  0.0   0.0   0:00.03 [kworker/1:1H-kblockd]
+23586 root         20   0    0    0    0 I  0.0   0.0   0:00.40 [kworker/0:1-mm_percpu_wq]
+23585 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:3]
+23534 root          0 -20    0    0    0 I  0.0   0.0   0:00.06 [kworker/2:1H-kblockd]
+23523 root          0 -20    0    0    0 I  0.0   0.0   0:00.03 [kworker/0:1H-kblockd]
+23449 root         20   0    0    0    0 I  0.0   0.0   0:01.03 [kworker/3:1-mm_percpu_wq]
+23374 u0_a93       20   0 6.2G 189M 118M S  0.0   5.0   5:12.08 io.github.glassesapp
+23346 root         20   0    0    0    0 I  0.0   0.0   0:04.05 [kworker/u8:7-devfreq_wq]
+23319 root         20   0    0    0    0 I  0.0   0.0   0:01.89 [kworker/u8:6-memlat_wq]
+
+
+
+Tasks: 406 total,   1 running, 405 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3474576K used,   391012K free,     6948K buffers
+ Swap:  2097148K total,   479268K used,  1617880K free,  1983732K cached
+400%cpu  17%user   7%nice  12%sys 361%idle   0%iow   3%irq   1%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+23374 u0_a93       20   0 6.2G 189M 118M S 22.5   5.0   5:12.08 io.github.glassesapp
+23767 shell        20   0 2.1G 5.0M 3.9M R  4.5   0.1   0:00.15 top -b -n 3 -d 2 -m 20
+  204 root         20   0 2.1G 7.3M 6.1M S  2.0   0.1  29:33.46 ueventd
+ 1456 shell        20   0 2.3G 7.0M 5.5M S  1.5   0.1  17:17.76 adbd --root_seclabel=u:r:su:s0
+23319 root         20   0    0    0    0 I  1.0   0.0   0:01.89 [kworker/u8:6-devfreq_wq]
+23173 system       30  10 2.1G 3.9M 3.2M S  1.0   0.1   0:06.12 logcat -b all -f /data/user_de/0/com.ffalconxr.mercury.launcher/files/logcat/865315521940101/logcat_166_2026_11_10_14_47_26-2026_11_10_15_47_26.log
+22992 root         20   0    0    0    0 I  1.0   0.0   0:17.02 [kworker/u8:4-bwmon_wq]
+ 1876 system       20   0 8.6G 271M 217M S  1.0   7.1  53:04.12 com.ffalconxr.mercury.launcher
+23346 root         20   0    0    0    0 I  0.5   0.0   0:04.05 [kworker/u8:7-devfreq_wq]
+23051 root         20   0    0    0    0 I  0.5   0.0   0:00.80 [kworker/3:0-events]
+22295 shell        20   0 2.0G 3.1M 2.6M S  0.5   0.0   0:45.78 process-tracker --interval 1000
+22285 shell        20   0 2.0G 3.4M 2.9M S  0.5   0.0   0:10.74 logcat -v long -v epoch
+ 1757 u0_a70       20   0 6.3G 195M 146M S  0.5   5.1   3:26.22 com.android.systemui
+ 1291 system       18  -2  10G 411M 361M S  0.5  10.8  67:34.90 system_server
+  768 system       20   0 2.0G 5.2M 4.7M S  0.5   0.1   9:24.41 android.hardware.health@2.1-service
+  558 system       20   0 2.2G 6.3M 6.3M S  0.5   0.1   4:40.95 qseecomd
+  403 system       20   0 2.1G 5.0M 4.4M S  0.5   0.1   0:32.08 servicemanager
+  397 logd         30  10 2.2G 4.7M 3.6M S  0.5   0.1  19:17.09 logd
+   37 root         20   0    0    0    0 S  0.5   0.0   1:23.52 [rcuop/3]
+   13 root         20   0    0    0    0 I  0.5   0.0   7:37.93 [rcu_preempt]
+
+
+
+Tasks: 406 total,   1 running, 405 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3484120K used,   381468K free,     6948K buffers
+ Swap:  2097148K total,   479268K used,  1617880K free,  1983732K cached
+400%cpu  15%user   4%nice   8%sys 372%idle   0%iow   2%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+23374 u0_a93       20   0 6.2G 189M 118M S 18.5   5.0   5:12.53 io.github.glassesapp
+23767 shell        20   0 2.1G 5.2M 3.9M R  4.5   0.1   0:00.24 top -b -n 3 -d 2 -m 20
+ 1876 system       20   0 8.6G 271M 217M S  1.5   7.1  53:04.14 com.ffalconxr.mercury.launcher
+23346 root         20   0    0    0    0 I  1.0   0.0   0:04.06 [kworker/u8:7-memlat_wq]
+23319 root         20   0    0    0    0 I  0.5   0.0   0:01.91 [kworker/u8:6-bwmon_wq]
+22992 root         20   0    0    0    0 I  0.5   0.0   0:17.04 [kworker/u8:4-memlat_wq]
+22295 shell        20   0 2.0G 3.1M 2.6M S  0.5   0.0   0:45.79 process-tracker --interval 1000
+ 1456 shell        20   0 2.3G 6.9M 5.5M S  0.5   0.1  17:17.79 adbd --root_seclabel=u:r:su:s0
+  366 root         RT   0    0    0    0 S  0.5   0.0   3:48.27 [irq/26-190b6400]
+   15 root         20   0    0    0    0 S  0.5   0.0   1:32.46 [rcuop/0]
+23762 shell        20   0 2.0G 3.2M 2.6M S  0.0   0.0   0:00.02 sh /data/local/tmp/gr.sh
+23758 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0]
+23756 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:0H]
+23730 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:3-rcu_gp]
+23719 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:1]
+23714 root          0 -20    0    0    0 I  0.0   0.0   0:02.47 [kworker/u9:3-hal_register_write_wq]
+23662 root          0 -20    0    0    0 I  0.0   0.0   0:01.52 [kworker/u9:2-hal_register_write_wq]
+23604 root          0 -20    0    0    0 D  0.0   0.0   0:00.04 [kworker/3:2H+kblockd]
+23595 root          0 -20    0    0    0 I  0.0   0.0   0:00.03 [kworker/1:1H-kblockd]
+23586 root         20   0    0    0    0 I  0.0   0.0   0:00.40 [kworker/0:1-pm]
+
+--- glasses app threads (pid 23374)
+Threads: 42 total,   1 running,  41 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3479224K used,   386364K free,     6948K buffers
+ Swap:  2097148K total,   479268K used,  1617880K free,  1983732K cached
+400%cpu  17%user   3%nice  31%sys 345%idle   0%iow   3%irq   0%sirq   0%host
+  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          PROCESS
+23374 u0_a93       20   0 6.2G 203M 118M S 20.6   5.3   0:46.10 thub.glassesapp io.github.glassesapp
+23592 u0_a93       30  10 6.2G 203M 118M S  3.4   5.3   0:04.96 perf-sampler    io.github.glassesapp
+23383 u0_a93       29   9 6.2G 204M 118M S  3.4   5.3   0:03.01 Jit thread pool io.github.glassesapp
+23385 u0_a93       24   4 6.2G 204M 118M S  3.4   5.3   0:00.96 ReferenceQueueD io.github.glassesapp
+23728 u0_a93       20   0 6.2G 201M 118M S  0.0   5.3   0:00.63 Binder:23374_C  io.github.glassesapp
+23726 u0_a93       20   0 6.2G 201M 118M S  0.0   5.3   0:00.44 Binder:23374_B  io.github.glassesapp
+23720 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:00.11 pool-2-thread-1 io.github.glassesapp
+23718 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:01.39 Binder:23374_A  io.github.glassesapp
+23717 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:01.13 Binder:23374_9  io.github.glassesapp
+23716 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:01.06 Binder:23374_8  io.github.glassesapp
+23715 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:00.80 Binder:23374_7  io.github.glassesapp
+23711 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:01.65 Binder:23374_6  io.github.glassesapp
+23612 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:00.00 CameraManager   io.github.glassesapp
+23607 u0_a93       20   0 6.2G 203M 118M S  0.0   5.3   0:01.29 Binder:23374_5  io.github.glassesapp
+23569 u0_a93       10 -10 6.2G 204M 118M S  0.0   5.3   0:10.90 HwBinder:23374_ io.github.glassesapp
+23568 u0_a93        4 -16 6.2G 204M 118M S  0.0   5.3   0:00.00 CodecLooper     io.github.glassesapp
+23567 u0_a93        4 -16 6.2G 204M 118M S  0.0   5.3   0:00.00 CodecLooper     io.github.glassesapp
+23566 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.02 CCodecWatchdog  io.github.glassesapp
+23512 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.00 AudioPortEventH io.github.glassesapp
+23508 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:04.33 pool-3-thread-1 io.github.glassesapp
+23436 u0_a93       18  -2 6.2G 204M 118M S  0.0   5.3   0:00.04 queued-work-loo io.github.glassesapp
+23423 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:01.60 Binder:23374_4  io.github.glassesapp
+23410 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.00 xrspatial-bind  io.github.glassesapp
+23409 u0_a93       10 -10 6.2G 204M 118M S  0.0   5.3   0:00.00 thub.glassesapp io.github.glassesapp
+23408 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:06.52 Binder:23374_4  io.github.glassesapp
+23406 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.02 InsetsAnimation io.github.glassesapp
+23405 u0_a93       18  -2 6.2G 204M 118M S  0.0   5.3   0:00.00 hwuiTask1       io.github.glassesapp
+23404 u0_a93       18  -2 6.2G 204M 118M S  0.0   5.3   0:00.00 hwuiTask0       io.github.glassesapp
+23401 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.01 NsdManager      io.github.glassesapp
+23399 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:00.00 WifiManagerThre io.github.glassesapp
+23396 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:04.33 xrphone-decoder io.github.glassesapp
+23393 u0_a93       16  -4 6.2G 204M 118M S  0.0   5.3   0:00.04 RenderThread    io.github.glassesapp
+23392 u0_a93       29   9 6.2G 204M 118M S  0.0   5.3   0:00.21 Profile Saver   io.github.glassesapp
+23391 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:04.28 Binder:23374_3  io.github.glassesapp
+23390 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:02.03 Binder:23374_2  io.github.glassesapp
+23389 u0_a93       20   0 6.2G 204M 118M S  0.0   5.3   0:01.33 Binder:23374_1  io.github.glassesapp
+23387 u0_a93       24   4 6.2G 204M 118M S  0.0   5.3   0:00.00 FinalizerWatchd io.github.glassesapp
+23386 u0_a93       24   4 6.2G 204M 118M S  0.0   5.3   0:00.37 FinalizerDaemon io.github.glassesapp
+23384 u0_a93       24   4 6.2G 204M 118M R  0.0   5.3   0:14.73 HeapTaskDaemon  io.github.glassesapp
+23382 u0_a93        0 -20 6.2G 204M 118M S  0.0   5.3   0:00.00 ADB-JDWP Connec io.github.glassesapp
+23381 u0_a93        0 -20 6.2G 203M 118M S  0.0   5.3   0:00.00 perfetto_hprof_ io.github.glassesapp
+23380 u0_a93        0 -20 6.2G 203M 118M S  0.0   5.3   0:00.00 Signal Catcher  io.github.glassesapp
+
+
+
+Threads: 42 total,   0 running,  42 sleeping,   0 stopped,   0 zombie
+  Mem:  3865588K total,  3480900K used,   384688K free,     6948K buffers
+ Swap:  2097148K total,   479268K used,  1617880K free,  1983736K cached
+400%cpu  10%user   4%nice   9%sys 375%idle   0%iow   3%irq   1%sirq   0%host
+  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          PROCESS
+23374 u0_a93       20   0 6.2G 194M 118M S  7.0   5.1   0:46.16 thub.glassesapp io.github.glassesapp
+23384 u0_a93       24   4 6.2G 194M 118M S  3.0   5.1   0:14.73 HeapTaskDaemon  io.github.glassesapp
+23592 u0_a93       30  10 6.2G 194M 118M S  1.0   5.1   0:04.97 perf-sampler    io.github.glassesapp
+23385 u0_a93       24   4 6.2G 194M 118M S  0.5   5.1   0:00.97 ReferenceQueueD io.github.glassesapp
+23728 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.63 Binder:23374_C  io.github.glassesapp
+23726 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.44 Binder:23374_B  io.github.glassesapp
+23720 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.11 pool-2-thread-1 io.github.glassesapp
+23718 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.39 Binder:23374_A  io.github.glassesapp
+23717 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.13 Binder:23374_9  io.github.glassesapp
+23716 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.06 Binder:23374_8  io.github.glassesapp
+23715 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.80 Binder:23374_7  io.github.glassesapp
+23711 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.65 Binder:23374_6  io.github.glassesapp
+23612 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.00 CameraManager   io.github.glassesapp
+23607 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.29 Binder:23374_5  io.github.glassesapp
+23567 u0_a93        4 -16 6.2G 194M 118M S  0.0   5.1   0:00.00 CodecLooper     io.github.glassesapp
+23568 u0_a93        4 -16 6.2G 194M 118M S  0.0   5.1   0:00.00 CodecLooper     io.github.glassesapp
+23569 u0_a93       10 -10 6.2G 194M 118M S  0.0   5.1   0:10.90 HwBinder:23374_ io.github.glassesapp
+23566 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.02 CCodecWatchdog  io.github.glassesapp
+23512 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.00 AudioPortEventH io.github.glassesapp
+23508 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:04.33 pool-3-thread-1 io.github.glassesapp
+23436 u0_a93       18  -2 6.2G 194M 118M S  0.0   5.1   0:00.04 queued-work-loo io.github.glassesapp
+23423 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:01.60 Binder:23374_4  io.github.glassesapp
+23410 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:00.00 xrspatial-bind  io.github.glassesapp
+23409 u0_a93       10 -10 6.2G 194M 118M S  0.0   5.1   0:00.00 thub.glassesapp io.github.glassesapp
+23408 u0_a93       20   0 6.2G 194M 118M S  0.0   5.1   0:06.52 Binder:23374_4  io.github.glassesapp
+
+--- cpuinfo
+Load: 9.81 / 8.01 / 3.83
+CPU usage from 366167ms to 66097ms ago (2026-11-10 14:57:03.614 to 2026-11-10 15:02:03.683):
+  69% 23374/io.github.glassesapp: 48% user + 20% kernel / faults: 693974 minor 1 major
+  2% 783/vendor.qti.camera.provider@2.7-service_64: 1.4% user + 0.5% kernel / faults: 319919 minor 253 major
+  27% 770/android.hardware.sensors@2.1-service.multihal: 6.5% user + 20% kernel / faults: 4371888 minor
+  17% 827/surfaceflinger: 10% user + 6.7% kernel / faults: 39130 minor 3 major
+  12% 1291/system_server: 5.6% user + 6.8% kernel / faults: 16445 minor 2643 major
+  10% 806/media.hwcodec: 4.7% user + 5.3% kernel / faults: 15897 minor 6 major
+  9% 790/vendor.qti.hardware.display.composer-service: 5.5% user + 3.4% kernel / faults: 42766 minor
+  8% 2685/com.rayneo.xr.runtime: 4.9% user + 3% kernel / faults: 10 minor
+  5.9% 886/cameraserver: 3.2% user + 2.7% kernel / faults: 44392 minor 8 major
+  5.6% 1865/dp_rx_thread_1: 0% user + 5.6% kernel
+  4.3% 1456/adbd: 0.9% user + 3.3% kernel / faults: 1126 minor
+  3.3% 397/logd: 0.5% user + 2.7% kernel / faults: 18217 minor 1 major
+  3% 455/kgsl_devfreq_no: 0% user + 3% kernel
+  2.3% 469/crtc_commit:155: 0% user + 2.3% kernel
+  1.9% 1876/com.ffalconxr.mercury.launcher: 1.3% user + 0.6% kernel / faults: 9014 minor 4865 major
+  1.9% 456/kgsl_hwsched: 0% user + 1.9% kernel
+  1.8% 786/vendor.qti.hardware.AGMIPC@1.0-service: 0.5% user + 1.2% kernel / faults: 4846 minor 35 major
+  1.5% 766/android.hardware.audio.service_64: 0.5% user + 1% kernel / faults: 3015 minor 5 major
+  1.5% 822/audioserver: 0.6% user + 0.8% kernel / faults: 2237 minor 19 major
+  1.4% 34/ksoftirqd/3: 0% user + 1.4% kernel
+  1.3% 23309/kworker/u9:1-hal_register_write_wq: 0% user + 1.3% kernel
+  1.3% 20230/kworker/u9:0-hal_register_write_wq: 0% user + 1.3% kernel
+  1.2% 204/ueventd: 1.1% user + 0.1% kernel / faults: 473 minor
+  1% 776/android.hardware.wifi@1.0-service: 0.3% user + 0.6% kernel / faults: 52458 minor
+  1% 22258/irq/391-dwc3: 0% user + 1% kernel
+  1% 13/rcu_preempt: 0% user + 1% kernel
+  1% 2534/com.rayneo.media: 0.7% user + 0.2% kernel / faults: 5964 minor 308 major
+  0.9% 23173/logcat: 0.3% user + 0.6% kernel / faults: 411 minor
+  0.9% 22992/kworker/u8:4-memlat_wq: 0% user + 0.9% kernel / faults: 2 minor
+  0.9% 1134/gmu_f2h: 0% user + 0.9% kernel
+  0.8% 23080/kworker/u8:3-memlat_wq: 0% user + 0.8% kernel / faults: 10 minor
+  0.8% 482/irq/291-msm-vid: 0% user + 0.8% kernel
+  0.8% 22285/logcat: 0.1% user + 0.6% kernel / faults: 877 minor
+  0.7% 22281/logcat: 0.2% user + 0.5% kernel / faults: 878 minor
+  0.7% 12/ksoftirqd/0: 0% user + 0.7% kernel
+  0.7% 23346/kworker/u8:7-kgsl-lockless-work: 0% user + 0.7% kernel / faults: 12 minor
+  0.6% 30/rcuog/2: 0% user + 0.6% kernel
+  0.5% 14/rcuog/0: 0% user + 0.5% kernel
+
+--- thermal
+IsStatusOverride: false
+ThermalStatusListeners:
+Thermal Status: 0
+
+--- glasses app log (last 300 lines)
+--------- beginning of main
+11-10 15:01:35.022 23374 23374 I RayNeoXR: XRClient::ReleaseConnection
+11-10 15:01:39.871 23374 23568 D BufferPoolAccessor2.0: bufferpool2 0xb40000799a1d1828 : 0(0 size) total buffers - 0(0 size) used buffers - 7916/7921 (recycle/alloc) - 5/7918 (fetch/transfer)
+11-10 15:01:39.871 23374 23568 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+
+--- warnings/errors all apps (last 150)
+--------- beginning of kernel
+11-10 15:02:44.087 23080 23080 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 265 soc_h = 100
+11-10 15:02:44.089 23080 23080 W FG_CW221X: sw_jeita_update-661 : temp 265 jeita_level 3
+11-10 15:02:44.089 23080 23080 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:02:44.093 23080 23080 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:02:44.096 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.096 23050 23050 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:44.100 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.113   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.113   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:44.123   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:44.130 23586 23586 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:02:44.131   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.131   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:44.140   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.140   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:44.144   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:44.146   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:44.146   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:49.186 23080 23080 W FG_CW221X: cw_get_capacity-415 : CW2015[415]: UI_SOC = 100 larger 100!!!!
+11-10 15:02:49.205 23080 23080 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 265 soc_h = 100
+11-10 15:02:49.206 23080 23080 W FG_CW221X: sw_jeita_update-661 : temp 265 jeita_level 3
+11-10 15:02:49.206 23080 23080 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:02:49.207 23080 23080 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:02:49.212 23316 23316 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.212 23316 23316 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:49.213 23316 23316 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.218   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.219   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:49.231   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:49.233   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.233   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:49.242 23586 23586 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:02:49.248   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.248   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:49.252   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:49.254   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:49.254   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:54.312 23080 23080 W FG_CW221X: cw_get_capacity-415 : CW2015[415]: UI_SOC = 100 larger 100!!!!
+11-10 15:02:54.327 23080 23080 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 265 soc_h = 100
+11-10 15:02:54.328 23080 23080 W FG_CW221X: sw_jeita_update-661 : temp 265 jeita_level 3
+11-10 15:02:54.329 23080 23080 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:02:54.332 23080 23080 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:02:54.333 23586 23586 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.334 23586 23586 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:54.338 23586 23586 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.343   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.343   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:54.354   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:54.361   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.362   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:54.363 23051 23051 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:02:54.371   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.371   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:54.375   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:54.376   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:54.377   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:59.435 23319 23319 W FG_CW221X: cw_get_capacity-415 : CW2015[415]: UI_SOC = 100 larger 100!!!!
+11-10 15:02:59.451 23319 23319 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 265 soc_h = 100
+11-10 15:02:59.453 23319 23319 W FG_CW221X: sw_jeita_update-661 : temp 265 jeita_level 3
+11-10 15:02:59.453 23319 23319 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:02:59.456 23319 23319 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:02:59.458 23586 23586 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.459 23586 23586 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:59.460 23586 23586 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.465   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.466   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:59.477   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:59.481   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.481   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:59.484 23051 23051 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:02:59.492   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.492   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:02:59.496   768   768 W healthd : battery l=100 v=4391 t=26.5 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:02:59.498   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:02:59.498   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:04.552 23319 23319 W FG_CW221X: cw_get_capacity-415 : CW2015[415]: UI_SOC = 100 larger 100!!!!
+11-10 15:03:04.571 23319 23319 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 260 soc_h = 100
+11-10 15:03:04.572 23319 23319 W FG_CW221X: sw_jeita_update-661 : temp 260 jeita_level 3
+11-10 15:03:04.572 23319 23319 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:03:04.575 23319 23319 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:03:04.578 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.578 23050 23050 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:04.582 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.589   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.590   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:04.601   768   768 W healthd : battery l=100 v=4391 t=26.0 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:03:04.605 23051 23051 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:03:04.606   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.606   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:04.614   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.614   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:04.621   768   768 W healthd : battery l=100 v=4391 t=26.0 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:03:04.622   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:04.622   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:08.536   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:08.536   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:08.541   768   768 W healthd : battery l=100 v=4391 t=26.0 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:03:08.544   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:08.544   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:09.666 22992 22992 W FG_CW221X: cw_get_capacity-415 : CW2015[415]: UI_SOC = 100 larger 100!!!!
+11-10 15:03:09.685 22992 22992 W FG_CW221X: cw_update_data-778 : vol = 4391  current = 0 cap = 100 temp = 260 soc_h = 100
+11-10 15:03:09.687 22992 22992 W FG_CW221X: sw_jeita_update-661 : temp 260 jeita_level 3
+11-10 15:03:09.687 22992 22992 W FG_CW221X: sw_jeita_update-691 : voltage 4391 ichg 240000
+11-10 15:03:09.689 22992 22992 W FG_CW221X: sw_jeita_update-705 : sw_jeita_update: ichg do not re write
+11-10 15:03:09.694 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.694 23050 23050 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:09.698 23050 23050 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.703   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.703   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:09.715   768   768 W healthd : battery l=100 v=4391 t=26.0 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:03:09.717   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.717   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:09.723 23051 23051 E         : bq256xx_get_charging_enabled enable_status=0x1a
+11-10 15:03:09.729   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.729   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+11-10 15:03:09.733   768   768 W healthd : battery l=100 v=4391 t=26.0 h=2 st=5 c=0 cc=4 chg=u
+11-10 15:03:09.734   768   768 W FG_CW221X: cw221x_get_batt_status-1001 : cw221x_get_batt_status: online=1 enable=1 status=4
+11-10 15:03:09.734   768   768 W FG_CW221X: cw221x_get_batt_health-1032 : cw221x_get_batt_health: jeita_level=3 battery_health=1
+--------- beginning of main
+11-10 15:03:09.806  1381  1381 E android.hardware.thermal@2.0-service.qti-v2: ThermalHAL not initialized properly.
+--------- beginning of system
+11-10 15:03:09.807  1291  3163 E ThermalHalWrapper: Couldn't get temperatures because of HAL error: ThermalHAL not initialized properly.
+11-10 15:03:09.809  1381  1381 E android.hardware.thermal@2.0-service.qti-v2: ThermalHAL not initialized properly.
+11-10 15:03:09.810  1291  3163 E ThermalHalWrapper: Couldn't get temperature thresholds because of HAL error: ThermalHAL not initialized properly.
+
+=== done ===

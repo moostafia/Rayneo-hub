@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="input_service_label">Phone App input</string>
+    <string name="input_service_description">Lets your RayNeo glasses tap, scroll and type on this phone while Phone App is mirroring the screen to them. Only the glasses paired with the PIN shown in Phone App can send input.</string>
+</resources>

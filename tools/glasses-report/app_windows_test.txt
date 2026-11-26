@@ -1,0 +1,84 @@
+=== app_windows_test.sh 2026-11-12T16:48:22 ===
+Using glasses: A06B4AEB6312423
+--- helper running? (a number = yes)
+25960
+25967
+Listening for 75 seconds: on the glasses open Apps, tap FX, go into a folder, tap something.
+--- which app is on which screen (45 seconds in)
+Display #0 (activities from top to bottom):
+  * Task{d0388f5 #574 type=standard A=10084:xzr.perfmon U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    topResumedActivity=ActivityRecord{6a37485 u0 xzr.perfmon/io.github.glassesapp.LinkActivity t574}
+  * Task{7c3d678 #1 type=home ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    * Task{7bd83b0 #2 type=home A=1000:com.ffalconxr.mercury.launcher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+  * Task{f377896 #3 type=undefined ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=0}
+Display #39 (activities from top to bottom):
+  * Task{7519e93 #580 type=standard A=10088:nextapp.fx U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    topResumedActivity=ActivityRecord{cfc910d u0 nextapp.fx/.ui.ExplorerActivity t580}
+  ResumedActivity: ActivityRecord{6a37485 u0 xzr.perfmon/io.github.glassesapp.LinkActivity t574}
+      * Task{d0388f5 #574 type=standard A=10084:xzr.perfmon U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+      * Task{7c3d678 #1 type=home ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        * Task{7bd83b0 #2 type=home A=1000:com.ffalconxr.mercury.launcher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      * Task{f377896 #3 type=undefined ?? U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=0}
+      * Task{7519e93 #580 type=standard A=10088:nextapp.fx U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+--- the helper and the Glasses App
+11-12 16:48:26.919 I/GwCmd   (22253): 1794527306 ping
+11-12 16:48:27.080 I/GwHelper(27495): ping answered
+11-12 16:48:30.048 I/XrPhone (22253): app windows: screen 39 made (720x1280); putting FX on it
+11-12 16:48:30.049 I/GwCmd   (22253): 1794527310 am force-stop nextapp.fx
+11-12 16:48:30.049 I/XrPhone (22253): app windows: > am force-stop nextapp.fx
+11-12 16:48:30.049 I/GwCmd   (22253): 1794527310 am start --display 39 -n nextapp.fx/nextapp.fx.ui.ExplorerActivity
+11-12 16:48:30.050 I/XrPhone (22253): app windows: > am start --display 39 -n nextapp.fx/nextapp.fx.ui.ExplorerActivity
+11-12 16:48:30.055 I/XrPhone (22253): app windows: keeping nextapp.fx in front for the launcher (in front now: xzr.perfmon)
+11-12 16:48:30.350 I/GwHelper(27504): am force-stop nextapp.fx -> 
+11-12 16:48:30.568 I/GwHelper(27514): am start --display 39 -n nextapp.fx/nextapp.fx.ui.ExplorerActivity -> Starting: Intent { cmp=nextapp.fx/.ui.ExplorerActivity }
+11-12 16:48:33.388 I/GwCmd   (22253): 1794527313 input -d 39 tap 323 168
+11-12 16:48:33.388 I/XrPhone (22253): app windows: > input -d 39 tap 323 168
+11-12 16:48:33.625 I/GwHelper(27621): input -d 39 tap 323 168 -> 
+11-12 16:48:38.113 I/GwCmd   (22253): 1794527318 input -d 39 keyevent 4
+11-12 16:48:38.113 I/XrPhone (22253): app windows: > input -d 39 keyevent 4
+11-12 16:48:38.447 I/GwHelper(27662): input -d 39 keyevent 4 -> 
+11-12 16:48:46.239 I/GwCmd   (22253): 1794527326 input -d 39 tap 358 394
+11-12 16:48:46.239 I/XrPhone (22253): app windows: > input -d 39 tap 358 394
+11-12 16:48:46.567 I/GwHelper(27754): input -d 39 tap 358 394 -> 
+11-12 16:48:48.961 I/GwCmd   (22253): 1794527328 input -d 39 tap 122 266
+11-12 16:48:48.961 I/XrPhone (22253): app windows: > input -d 39 tap 122 266
+11-12 16:48:49.103 I/GwHelper(27792): input -d 39 tap 122 266 -> 
+11-12 16:48:54.882 I/GwCmd   (22253): 1794527334 input -d 39 keyevent 4
+11-12 16:48:54.882 I/XrPhone (22253): app windows: > input -d 39 keyevent 4
+11-12 16:48:55.201 I/GwHelper(27890): input -d 39 keyevent 4 -> 
+11-12 16:49:00.263 I/GwCmd   (22253): 1794527340 input -d 39 keyevent 4
+11-12 16:49:00.263 I/XrPhone (22253): app windows: > input -d 39 keyevent 4
+11-12 16:49:00.536 I/GwHelper(27925): input -d 39 keyevent 4 -> 
+--- what Android did
+11-12 16:48:30.238 I/ActivityManager( 1291): Force stopping nextapp.fx appid=10088 user=0: from pid 27501
+11-12 16:48:30.462 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=nextapp.fx/.ui.ExplorerActivity} from uid 2000
+11-12 16:49:09.503 I/ActivityTaskManager( 1291): START u0 {flg=0x10000000 cmp=com.ffalconxr.mercury.launcher/.lockscreen.LockScreenActivity (has extras)} from uid 1000
+--- the Glasses App, last lines
+11-12 16:48:49.849 I/XrPhone (22253): status: Looking for your phone on the Wi-FiΓÇª
+11-12 16:48:50.110 I/XrPhone (22253): tracking (3 s): position tracked, head 0.01 m from the start (farthest 0.01), still jitter 0.383 deg (smoothed), level on 0.2 deg
+11-12 16:48:50.699 I/XrPhone (22253): tap: the cursor is on nothing
+11-12 16:48:51.165 I/XrPhone (22253): enhancer: ready
+11-12 16:48:51.165 I/XrPhone (22253): enhancer: drawing each eye through the dials at 640x480
+11-12 16:48:53.110 I/XrPhone (22253): tracking (3 s): position tracked, head 0.01 m from the start (farthest 0.01), still jitter 0.383 deg (smoothed), level on 0.2 deg
+11-12 16:48:53.766 I/XrPhone (22253): hand tracker: 59 ms a look on the GPU
+11-12 16:48:54.871 I/XrPhone (22253): tap on something else: ignored, 16% across, 83% down
+11-12 16:48:56.112 I/XrPhone (22253): tracking (3 s): position tracked, head 0.01 m from the start (farthest 0.01), still jitter 0.414 deg (smoothed), level on 0.4 deg
+11-12 16:48:57.733 I/XrPhone (22253): phone not found (glasses at [10.140.3.239])
+11-12 16:48:57.741 I/XrPhone (22253): status: Phone not found: tap Start mirroring in Phone App, with both on the same Wi-Fi or the phone's hotspot
+11-12 16:48:58.290 I/XrPhone (22253): tap: the cursor is on nothing
+11-12 16:48:58.764 I/XrPhone (22253): enhancer: ready
+11-12 16:48:58.766 I/XrPhone (22253): enhancer: drawing each eye through the dials at 640x480
+11-12 16:48:59.113 I/XrPhone (22253): tracking (3 s): position tracked, head 0.00 m from the start (farthest 0.00), still jitter 0.414 deg (smoothed), level on 0.3 deg
+11-12 16:48:59.749 I/XrPhone (22253): status: Looking for your phone on the Wi-FiΓÇª
+11-12 16:49:00.260 I/XrPhone (22253): tap on something else: ignored, 9% across, 22% down
+11-12 16:49:01.126 I/XrPhone (22253): tap: the cursor is on nothing
+11-12 16:49:01.571 I/XrPhone (22253): enhancer: ready
+11-12 16:49:01.573 I/XrPhone (22253): enhancer: drawing each eye through the dials at 640x480
+11-12 16:49:02.116 I/XrPhone (22253): tracking (3 s): position tracked, head 0.01 m from the start (farthest 0.01), still jitter 0.414 deg (smoothed), level on 0.2 deg
+11-12 16:49:05.118 I/XrPhone (22253): tracking (3 s): position tracked, head 0.04 m from the start (farthest 0.04), still jitter 0.414 deg (smoothed), level on 0.6 deg
+11-12 16:49:07.611 I/XrPhone (22253): phone not found (glasses at [10.140.3.239])
+11-12 16:49:07.622 I/XrPhone (22253): status: Phone not found: tap Start mirroring in Phone App, with both on the same Wi-Fi or the phone's hotspot
+11-12 16:49:08.124 I/XrPhone (22253): tracking (3 s): position tracked, head 0.15 m from the start (farthest 0.17), still jitter 0.414 deg (smoothed), level on 0.6 deg
+--- lines heard: 404
+
+=== done ===
