@@ -12,6 +12,18 @@ The **Phone App** runs on your phone and does the work: it shows your phone's sc
 - **Shizuku** on the phone, for Hub windows (why: see below).
 - Your own **Claude API key** for A Eye and price checks. It is kept only in Phone App's private storage on your phone, never in this project.
 
+## Which phones work
+
+You don't need a top-end phone for most of it.
+
+- **Mirroring, voice commands and A Eye** should run on a decent mid-range phone from the last few years.
+- **Claude lookups and price checks** happen online, so they barely use the phone at all.
+- **The Hub is the heavy part.** Each Hub window is another live video stream the phone has to encode, so the mirrored screen plus three Hub windows is four at once. A mid-range phone may manage one or two windows before it lags or heats up; for all three, use a stronger phone.
+- **Android 11 or newer**, so Shizuku can start without a computer (wireless debugging).
+- **Good Wi-Fi or the phone's hotspot**, ideally 5 GHz.
+
+> **Tested so far only on a Samsung Galaxy S25 (SM-S938W, Android 17)** with RayNeo X3 Pro glasses. Everything above about other phones is a best guess until someone tries one. If you test on another phone, please share how it went.
+
 ## 1. Getting started
 
 1.  **On the phone:** open Phone App and tap **Start mirroring**. Note the 6-digit PIN it shows.
